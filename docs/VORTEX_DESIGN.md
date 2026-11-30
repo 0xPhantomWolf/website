@@ -30,20 +30,19 @@ Edit `src/vortex/content.json`. A case study's title must match its file in `src
 
 ## Tests
 
-`npm test` (unit) and `npm run test:e2e` (every route at phone width, menu and its keyboard focus, work filter, form validation and the unconfigured-form message, image viewer, FAQ, and the CSP in `public/_headers`).
+`npm test` (unit, including a real `CONTENT_SOURCE=cms` build that must fail without a release) and `npm run test:e2e` (every route at phone width, menu and its keyboard focus, work filter, form validation and the unconfigured-form message, image viewer, FAQ, the CSP in `public/_headers`, the `/process/` hero buttons at 320 and 360px, and the phone hero).
 
 ## Content and the CMS pipeline (not wired yet)
 
 The Vortex pages read `src/vortex/content.json` directly. They do not go through `src/lib/content`, so the Directus release pipeline does not reach them:
 
-- `CONTENT_SOURCE=cms` and `cms-shadow` change nothing that is rendered, and `npm run cms:build-local` builds the JSON content. The old `BaseLayout` called `ensureContentMode()`, which checked the active release, wrote the build pin and ran the shadow parity audit. Nothing calls it now, so a `cms` build no longer fails closed.
+- `VortexLayout.astro` runs `ensureContentMode()` in `cms` mode, as the old `BaseLayout` did, so a `cms` build with no valid active release fails. With a valid release the build succeeds but still renders `content.json`, not the release. `cms-shadow` changes nothing that is rendered.
 - The pages do not apply the publication gates. `publicationApproved`, `draft` and `sample` in `src/content/case-studies/*.md`, and `isPublished` in `src/data/team.ts`, only shape the sitemap: unpublishing a project there leaves its page built. (Today all six case studies are approved and all nine people are published, so the output matches.)
 
 Wiring it would take:
 
-1. **The build gate.** Call `ensureContentMode()` once per build again (from `VortexLayout.astro` or a helper every page calls).
-2. **One source for cases and people.** A small adapter (for example `src/vortex/source.ts`) returns `Case[]` and `Person[]`: from `getProjectsForRender()` and `getTeamForRender()` in `cms` mode, and from `content.json` filtered by the same publication gates in `local` mode. `render.ts` and the pages use it instead of `CASES` and `PEOPLE`.
-3. **Fields the CMS does not hold.** `NormalizedProject` has the title, client, category, filters, technologies, URL and screenshots, but not the subtitle, overview, challenge, feature list, technology status notes, role, dates, delivered, built with, integrations, QA, evidence, summary or accent colour. `NormalizedTeamMember` has the intro, biography, responsibilities, expertise and related people, but not the design's section groups, summary or thumbnail. Either add these to the Directus schema (`cms/scripts/apply-schema.mjs`, `directus-mappers.ts`, the release snapshot types), or keep them in `content.json` keyed by slug and merge them over the CMS record.
-4. **Images.** `cms:media` materialises original screenshots. The design expects the 800 and 1600 px WebP and 720 px phone crops made by `scripts/make_vortex_images.py`, so run the same resize on materialised media or fall back to the originals.
-5. **Page copy.** The CMS homepage record covers the hero and team film, and page sections cover about, process and FAQ, but they would need mapping onto the design's blocks. The home specialities and the privacy and terms text have no CMS collection.
-6. **Tests.** Extend the content unit test to check the publication gates, and run the e2e suite against a fixture release (`npm run cms:fixture:seed`).
+1. **One source for cases and people.** A small adapter (for example `src/vortex/source.ts`) returns `Case[]` and `Person[]`: from `getProjectsForRender()` and `getTeamForRender()` in `cms` mode, and from `content.json` filtered by the same publication gates in `local` mode. `render.ts` and the pages use it instead of `CASES` and `PEOPLE`.
+2. **Fields the CMS does not hold.** `NormalizedProject` has the title, client, category, filters, technologies, URL and screenshots, but not the subtitle, overview, challenge, feature list, technology status notes, role, dates, delivered, built with, integrations, QA, evidence, summary or accent colour. `NormalizedTeamMember` has the intro, biography, responsibilities, expertise and related people, but not the design's section groups, summary or thumbnail. Either add these to the Directus schema (`cms/scripts/apply-schema.mjs`, `directus-mappers.ts`, the release snapshot types), or keep them in `content.json` keyed by slug and merge them over the CMS record.
+3. **Images.** `cms:media` materialises original screenshots. The design expects the 800 and 1600 px WebP and 720 px phone crops made by `scripts/make_vortex_images.py`, so run the same resize on materialised media or fall back to the originals.
+4. **Page copy.** The CMS homepage record covers the hero and team film, and page sections cover about, process and FAQ, but they would need mapping onto the design's blocks. The home specialities and the privacy and terms text have no CMS collection.
+5. **Tests.** Extend the content unit test to check the publication gates, and run the e2e suite against a fixture release (`npm run cms:fixture:seed`).
