@@ -64,3 +64,18 @@ test("pages load under the Content-Security-Policy in public/_headers", async ({
     expect(await page.evaluate(() => (window as unknown as { cspViolations: string[] }).cspViolations), route).toEqual([]);
   }
 });
+
+test("without a form endpoint, the contact form says nothing is sent", async ({ page }) => {
+  await page.goto("/contact/");
+  test.skip((await page.locator("form.form").getAttribute("data-endpoint")) !== "", "a form endpoint is configured in this build");
+  await expect(page.locator("[data-delivery=unconfigured]")).toContainText("this site won’t send it");
+  await page.fill("#full-name", "Test Person");
+  await page.fill("#business-email", "test@example.com");
+  await page.fill("#company-name", "Example Co");
+  await page.selectOption("#project-type", { index: 1 });
+  await page.fill("#project-description", "A test inquiry long enough to pass validation.");
+  await page.check("#privacy-consent");
+  await page.getByRole("button", { name: "Send message" }).click();
+  await expect(page.locator("[data-done]")).toContainText("No message has been sent");
+  await expect(page.locator("[data-done] textarea")).toHaveValue(/Test Person/);
+});

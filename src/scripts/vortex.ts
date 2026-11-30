@@ -165,9 +165,9 @@ function contactForm() {
     if (el && el.id !== "project-description") { if (msg) el.setAttribute("aria-describedby", id + "-err"); else el.removeAttribute("aria-describedby"); }
   };
   const done = $("[data-done]", f)!, btn = $<HTMLButtonElement>("button[type=submit]", f)!;
-  const fallback = (lead: string, text: string) => {
+  const fallback = (lead: string, text: string, note = "Copy your inquiry and email it to the team, or try again later.") => {
     done.hidden = false;
-    done.innerHTML = `<div class="ok" role="status"><p class="fd">${esc(lead)}</p><p class="tx2">Copy your inquiry and email it to the team, or try again later.</p><textarea class="in" readonly rows="7">${esc(text)}</textarea><p><button type="button" class="btn btn-glass btn-sm" data-copy>Copy inquiry</button></p></div>`;
+    done.innerHTML = `<div class="ok" role="status"><p class="fd">${esc(lead)}</p><p class="tx2">${esc(note)}</p><textarea class="in" readonly rows="7">${esc(text)}</textarea><p><button type="button" class="btn btn-glass btn-sm" data-copy>Copy inquiry</button></p></div>`;
     $("[data-copy]", done)?.addEventListener("click", async (ev) => {
       const b = ev.currentTarget as HTMLButtonElement;
       try { await navigator.clipboard.writeText(text); b.textContent = "Copied"; } catch { $<HTMLTextAreaElement>("textarea", done)?.select(); b.textContent = "Select and copy the text"; }
@@ -183,7 +183,7 @@ function contactForm() {
     const text = composeInquiry(v);
     const plan = planDelivery(f.dataset.endpoint || "", $<HTMLInputElement>("#gotcha")?.value || "", performance.now() - started);
     if (plan.mode === "blocked") { done.hidden = false; done.innerHTML = `<p class="err" role="alert">${esc(plan.reason)}</p>`; return; }
-    if (plan.mode === "unconfigured") { fallback("Your inquiry is ready to send", text); return; }
+    if (plan.mode === "unconfigured") { fallback("No message has been sent", text, "Online message delivery isn’t configured yet. You can copy your inquiry below."); return; }
     btn.disabled = true; btn.textContent = "Sending…";
     const res = await submitToProvider(plan.endpoint, new FormData(f));
     btn.disabled = false; btn.textContent = "Send message";
