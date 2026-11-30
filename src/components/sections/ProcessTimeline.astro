@@ -11,7 +11,7 @@ const { steps, compact = false } = Astro.props;
 
 {
   compact ? (
-    <ol class="process-track" data-process-progress>
+    <ol class="process-track">
       {steps.map((step, index) => (
         <li class="process-step">
           <p class="process-num">{index + 1}</p>
@@ -21,9 +21,9 @@ const { steps, compact = false } = Astro.props;
       ))}
     </ol>
   ) : (
-    <ol class="stage-list stagger-children">
+    <ol class="stage-list">
       {steps.map((step) => (
-        <li id={step.id} class="stage-row motion-item">
+        <li id={step.id} class="stage-row">
           <p class="stage-num" aria-hidden="true">{step.number}</p>
           <div class="stage-head">
             <h2 class="stage-title">{step.title}</h2>

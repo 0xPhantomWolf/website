@@ -1,0 +1,158 @@
+{
+ "born-to-rock": {
+  "images": [
+   {
+    "src": "/assets/vortex/born-to-rock-1-720.webp",
+    "w": 720,
+    "h": 1560
+   },
+   {
+    "src": "/assets/vortex/born-to-rock-2-720.webp",
+    "w": 720,
+    "h": 1560
+   },
+   {
+    "src": "/assets/vortex/born-to-rock-3-720.webp",
+    "w": 720,
+    "h": 1560
+   }
+  ],
+  "accent": "#675D5E"
+ },
+ "daniela-diamonds": {
+  "images": [
+   {
+    "src": "/assets/vortex/daniela-diamonds-1-1600.webp",
+    "srcSmall": "/assets/vortex/daniela-diamonds-1-800.webp",
+    "w": 1600,
+    "h": 1000
+   },
+   {
+    "src": "/assets/vortex/daniela-diamonds-2-1600.webp",
+    "srcSmall": "/assets/vortex/daniela-diamonds-2-800.webp",
+    "w": 1600,
+    "h": 1000
+   },
+   {
+    "src": "/assets/vortex/daniela-diamonds-3-1600.webp",
+    "srcSmall": "/assets/vortex/daniela-diamonds-3-800.webp",
+    "w": 1600,
+    "h": 1000
+   }
+  ],
+  "accent": "#797479"
+ },
+ "gain-energy-upstrima": {
+  "images": [
+   {
+    "src": "/assets/vortex/gain-energy-upstrima-1-1600.webp",
+    "srcSmall": "/assets/vortex/gain-energy-upstrima-1-800.webp",
+    "w": 1600,
+    "h": 1000
+   },
+   {
+    "src": "/assets/vortex/gain-energy-upstrima-2-1600.webp",
+    "srcSmall": "/assets/vortex/gain-energy-upstrima-2-800.webp",
+    "w": 1600,
+    "h": 1000
+   },
+   {
+    "src": "/assets/vortex/gain-energy-upstrima-3-1600.webp",
+    "srcSmall": "/assets/vortex/gain-energy-upstrima-3-800.webp",
+    "w": 1600,
+    "h": 1000
+   }
+  ],
+  "accent": "#366C5B"
+ },
+ "gowabi": {
+  "images": [
+   {
+    "src": "/assets/vortex/gowabi-1-1600.webp",
+    "srcSmall": "/assets/vortex/gowabi-1-800.webp",
+    "w": 1600,
+    "h": 1000
+   },
+   {
+    "src": "/assets/vortex/gowabi-2-1600.webp",
+    "srcSmall": "/assets/vortex/gowabi-2-800.webp",
+    "w": 1600,
+    "h": 1000
+   },
+   {
+    "src": "/assets/vortex/gowabi-3-1600.webp",
+    "srcSmall": "/assets/vortex/gowabi-3-800.webp",
+    "w": 1600,
+    "h": 1000
+   }
+  ],
+  "accent": "#86866C"
+ },
+ "medastare": {
+  "images": [
+   {
+    "src": "/assets/vortex/medastare-1-720.webp",
+    "w": 720,
+    "h": 1560
+   },
+   {
+    "src": "/assets/vortex/medastare-2-720.webp",
+    "w": 720,
+    "h": 1560
+   },
+   {
+    "src": "/assets/vortex/medastare-3-720.webp",
+    "w": 720,
+    "h": 1560
+   }
+  ],
+  "accent": "#8E6A4E"
+ },
+ "sample-brand-platform": {
+  "images": [],
+  "accent": null
+ },
+ "sample-launch-campaign": {
+  "images": [],
+  "accent": null
+ },
+ "sample-lead-journey": {
+  "images": [],
+  "accent": null
+ },
+ "sample-lifecycle-notes": {
+  "images": [],
+  "accent": null
+ },
+ "sample-search-program": {
+  "images": [],
+  "accent": null
+ },
+ "sample-social-system": {
+  "images": [],
+  "accent": null
+ },
+ "scaleup-systems": {
+  "images": [
+   {
+    "src": "/assets/vortex/scaleup-systems-1-1600.webp",
+    "srcSmall": "/assets/vortex/scaleup-systems-1-800.webp",
+    "w": 1600,
+    "h": 1000
+   },
+   {
+    "src": "/assets/vortex/scaleup-systems-2-1600.webp",
+    "srcSmall": "/assets/vortex/scaleup-systems-2-800.webp",
+    "w": 1600,
+    "h": 1000
+   },
+   {
+    "src": "/assets/vortex/scaleup-systems-3-1600.webp",
+    "srcSmall": "/assets/vortex/scaleup-systems-3-800.webp",
+    "w": 1600,
+    "h": 1000
+   }
+  ],
+  "accent": "#7F94C0"
+ }
+}

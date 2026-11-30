@@ -24,10 +24,10 @@ interface Props {
 const { shots, mobile } = Astro.props;
 ---
 
-<div class:list={["shot-gallery stagger-children", mobile ? "shot-gallery-mobile" : "shot-gallery-web"]} data-shot-gallery>
+<div class:list={["shot-gallery", mobile ? "shot-gallery-mobile" : "shot-gallery-web"]} data-shot-gallery>
   {
     shots.map((shot, index) => (
-      <figure class="motion-item">
+      <figure >
         <a
           class="shot-open"
           href={shot.src}

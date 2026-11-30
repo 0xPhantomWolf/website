@@ -61,10 +61,10 @@ const label = (person: TeamMember) => publicName(person) ?? person.role;
       </figure>
       <div class="profile-intro">
         {!member.isPublished && <p class="badge">Role profile</p>}
-        <p class="eyebrow hero-in">{name ? member.role : "Role"}</p>
-        <h1 class="page-title profile-name hero-in hero-in-2">{name ?? member.role}</h1>
-        <p class="lede profile-lede hero-in hero-in-3">{member.intro}</p>
-        {member.experience && <p class="profile-experience hero-in hero-in-3">{member.experience}</p>}
+        <p class="eyebrow">{name ? member.role : "Role"}</p>
+        <h1 class="page-title profile-name">{name ?? member.role}</h1>
+        <p class="lede profile-lede">{member.intro}</p>
+        {member.experience && <p class="profile-experience">{member.experience}</p>}
         {!member.isPublished && <p class="profile-note">This page describes the role.</p>}
         {
           links.length > 0 && (
@@ -81,7 +81,7 @@ const label = (person: TeamMember) => publicName(person) ?? person.role;
     </header>
   </div>
 
-  <section class="section profile-section reveal-up" aria-labelledby="overview-heading">
+  <section class="section profile-section" aria-labelledby="overview-heading">
     <div class="container-page split">
       <h2 id="overview-heading" class="split-title is-small">{member.isPublished ? "Background" : "Role overview"}</h2>
       <div class="copy">
@@ -92,7 +92,7 @@ const label = (person: TeamMember) => publicName(person) ?? person.role;
 
   {
     member.externalExperience && member.externalExperience.length > 0 && (
-      <section class="section profile-section reveal-up" aria-labelledby="external-heading">
+      <section class="section profile-section" aria-labelledby="external-heading">
         <div class="container-page split">
           <h2 id="external-heading" class="split-title is-small">Previous and external experience</h2>
           <div class="copy">
@@ -104,7 +104,7 @@ const label = (person: TeamMember) => publicName(person) ?? person.role;
     )
   }
 
-  <section class="section profile-section reveal-up" aria-labelledby="role-heading">
+  <section class="section profile-section" aria-labelledby="role-heading">
     <div class="container-page split">
       <h2 id="role-heading" class="split-title is-small">Responsibilities and expertise</h2>
       <div class="profile-columns">
@@ -140,7 +140,7 @@ const label = (person: TeamMember) => publicName(person) ?? person.role;
 
   {
     member.startupSupport && (
-      <section class="section profile-section reveal-up" aria-labelledby="startup-heading">
+      <section class="section profile-section" aria-labelledby="startup-heading">
         <div class="container-page split">
           <h2 id="startup-heading" class="split-title is-small">How this role supports startups</h2>
           <div class="copy">
@@ -153,7 +153,7 @@ const label = (person: TeamMember) => publicName(person) ?? person.role;
 
   {
     related.length > 0 && (
-      <section class="section profile-section reveal-up" aria-labelledby="related-heading">
+      <section class="section profile-section" aria-labelledby="related-heading">
         <div class="container-page split">
           <div>
             <h2 id="related-heading" class="split-title is-small">Related disciplines</h2>
@@ -180,7 +180,7 @@ const label = (person: TeamMember) => publicName(person) ?? person.role;
 
   {
     member.projectIds.length > 0 && (
-      <section class="section profile-section reveal-up" aria-labelledby="projects-heading">
+      <section class="section profile-section" aria-labelledby="projects-heading">
         <div class="container-page split">
           <h2 id="projects-heading" class="split-title is-small">Project contributions</h2>
           <ul class="line-list">

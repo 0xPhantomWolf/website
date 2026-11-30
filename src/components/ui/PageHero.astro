@@ -34,22 +34,22 @@ const hasActions = Astro.slots.has("actions");
     <div class:list={["inner-hero-grid", hasAside && "has-aside"]}>
       <div class="inner-hero-copy">
         <div class="inner-hero-head">
-          <p class="eyebrow hero-in">{eyebrow}</p>
+          <p class="eyebrow">{eyebrow}</p>
           {
             title ? (
               <HeroTitle text={title} />
             ) : (
-              <h1 class="page-title inner-title hero-in hero-in-2">
+              <h1 class="page-title inner-title">
                 <slot />
               </h1>
             )
           }
         </div>
         <div class="inner-hero-foot">
-          <p class="lede hero-in hero-in-3">{description}</p>
+          <p class="lede">{description}</p>
           {
             hasActions && (
-              <div class="inner-hero-actions hero-in hero-in-4">
+              <div class="inner-hero-actions">
                 <slot name="actions" />
               </div>
             )
@@ -58,7 +58,7 @@ const hasActions = Astro.slots.has("actions");
       </div>
       {
         hasAside && (
-          <div class="inner-hero-aside hero-in hero-in-3">
+          <div class="inner-hero-aside">
             <slot name="aside" />
           </div>
         )

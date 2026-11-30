@@ -1,0 +1,37 @@
+---
+/**
+ * The homepage's signature moment: a thin gold ring drawn around the halo pendant in the lobby
+ * photo, and the halo's light rising once it closes.
+ *
+ * The SVG uses the photo's own pixel grid (1813 × 868) and sits in .photo-hero-canvas, a box that
+ * is always exactly the photo's rendered size, so the ring stays on the pendant at every screen
+ * ratio without measuring anything in JavaScript. Geometry comes from an ellipse fit to the
+ * pendant's lit pixels: centre (1537, 249.6), radii 142 × 30, tilted -4.7°. The ring is the same
+ * ellipse scaled by 1.17, so it reads as an outline in the pendant's own plane.
+ *
+ * Pure CSS animation (global.css, "Hero ring"). Without motion it is simply drawn.
+ */
+const cx = 1537;
+const cy = 249.6;
+const rx = 166;
+const ry = 35.1;
+const ring = `M${cx - rx} ${cy} A${rx} ${ry} 0 1 1 ${cx + rx} ${cy} A${rx} ${ry} 0 1 1 ${cx - rx} ${cy}`;
+---
+
+<svg class="hero-halo" viewBox="0 0 1813 868" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="hero-halo-bloom" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe2b0" stop-opacity="0.55"></stop>
+      <stop offset="55%" stop-color="#ffd59a" stop-opacity="0.18"></stop>
+      <stop offset="100%" stop-color="#ffd59a" stop-opacity="0"></stop>
+    </radialGradient>
+    <filter id="hero-halo-soft" x="-10%" y="-60%" width="120%" height="220%">
+      <feGaussianBlur stdDeviation="4.5"></feGaussianBlur>
+    </filter>
+  </defs>
+  <g transform={`rotate(-4.7 ${cx} ${cy})`}>
+    <ellipse class="halo-bloom" cx={cx} cy={cy} rx="210" ry="66" fill="url(#hero-halo-bloom)"></ellipse>
+    <path class="halo-ring halo-ring-glow" d={ring} pathLength="1" filter="url(#hero-halo-soft)"></path>
+    <path class="halo-ring" d={ring} pathLength="1"></path>
+  </g>
+</svg>

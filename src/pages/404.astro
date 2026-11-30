@@ -1,27 +1,5 @@
 ---
-import GradientButton from "../components/ui/GradientButton.astro";
-import OutlineButton from "../components/ui/OutlineButton.astro";
-import PageHero from "../components/ui/PageHero.astro";
-import { site } from "../data/site";
-import BaseLayout from "../layouts/BaseLayout.astro";
+import VortexLayout from "../layouts/VortexLayout.astro";
+import { page404 } from "../vortex/render";
 ---
-
-<BaseLayout title="Page not found" description={`That page is not part of the ${site.name} website.`} noindex hasCanonical={false}>
-  <PageHero
-    eyebrow="404"
-    title="This page is not on the map."
-    description="The link may be out of date, or the page has not been published. You can return home or tell us what you were looking for."
-  >
-    <div slot="actions">
-      <div class="flex flex-wrap gap-3">
-        <GradientButton href="/">Back to home</GradientButton>
-        <OutlineButton href="/contact">Contact the team</OutlineButton>
-      </div>
-      <nav class="notfound-links" aria-label="Popular pages">
-        <a href="/portfolio" class="lux-link">Our Work</a>
-        <a href="/team" class="lux-link">Team</a>
-        <a href="/contact" class="lux-link">Contact</a>
-      </nav>
-    </div>
-  </PageHero>
-</BaseLayout>
+<VortexLayout title="Page not found" description="This page could not be found." noindex><Fragment set:html={page404()} /></VortexLayout>

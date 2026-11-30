@@ -348,21 +348,6 @@ picture {
   color: #f5f0e8;
 }
 
-.hero-stage {
-  position: relative;
-  border: 1px solid rgba(232, 220, 196, 0.2);
-  border-radius: 10px;
-  background:
-    radial-gradient(circle at 50% 40%, rgba(139, 92, 246, 0.22), transparent 55%),
-    linear-gradient(180deg, rgba(21, 17, 31, 0.8), rgba(9, 7, 19, 0.4));
-  box-shadow: 0 30px 80px rgba(76, 29, 149, 0.18);
-  overflow: hidden;
-}
-
-.float-slow {
-  animation: floaty 9s ease-in-out infinite;
-}
-
 .spin-slow {
   transform-box: fill-box;
   transform-origin: center;
@@ -385,14 +370,6 @@ picture {
   mask-image: linear-gradient(90deg, transparent 0%, transparent 40%, #000 66%, #000 88%, transparent 100%);
 }
 
-.hall-depth {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  pointer-events: none;
-  perspective: 1200px;
-}
-
 .hall-rig {
   position: absolute;
   top: 14%;
@@ -401,18 +378,6 @@ picture {
   height: 68%;
   transform-style: preserve-3d;
 }
-
-.hall-fin {
-  position: absolute;
-  top: 0;
-  bottom: 12%;
-  width: 1px;
-  background: linear-gradient(180deg, transparent, rgba(232, 220, 196, 0.72), transparent);
-}
-
-.hall-fin-a { left: 18%; transform: rotateY(-32deg); }
-.hall-fin-b { left: 48%; opacity: 0.7; }
-.hall-fin-c { left: 76%; transform: rotateY(24deg); opacity: 0.55; }
 
 .hall-sill {
   position: absolute;
@@ -781,11 +746,6 @@ picture {
   isolation: isolate;
 }
 
-@keyframes line-grow {
-  from { transform: scaleY(0); }
-  to { transform: scaleY(1); }
-}
-
 .field {
   display: grid;
   gap: 0.45rem;
@@ -1035,96 +995,7 @@ picture {
   transform: scale(1.04);
 }
 
-.reveal,
-.reveal-up,
-.reveal-fade,
-.reveal-scale,
-.motion-item {
-  opacity: 1;
-  transform: none;
-}
-
 @media (prefers-reduced-motion: no-preference) {
-  html.can-reveal :is(.reveal, .reveal-up, .reveal-fade, .reveal-scale) {
-    transition:
-      opacity var(--motion-duration-normal) var(--motion-ease-out),
-      transform var(--motion-duration-normal) var(--motion-ease-out);
-  }
-
-  html.can-reveal :is(.reveal, .reveal-up).await-reveal:not(.is-in) {
-    transform: translateY(var(--motion-distance));
-  }
-
-  html.can-reveal .reveal-fade.await-reveal:not(.is-in) {
-    transform: none;
-  }
-
-  html.can-reveal .reveal-scale.await-reveal:not(.is-in) {
-    transform: scale(var(--motion-scale));
-  }
-
-  html.can-reveal :is(.reveal, .reveal-up, .reveal-scale).is-in,
-  html.can-reveal :is(.reveal, .reveal-up, .reveal-fade, .reveal-scale):focus-within {
-    transform: none;
-  }
-
-  html.can-reveal .reveal-fade.is-in {
-    animation: media-settle var(--motion-duration-normal) var(--motion-ease-out) both;
-  }
-
-  html.can-reveal .stagger-children.await-reveal:not(.is-in) > .motion-item {
-    transform: translateY(var(--motion-distance));
-  }
-
-  html.can-reveal .stagger-children.is-in > .motion-item,
-  html.can-reveal .stagger-children:focus-within > .motion-item {
-    transform: none;
-    transition:
-      opacity var(--motion-duration-normal) var(--motion-ease-spring),
-      transform var(--motion-duration-normal) var(--motion-ease-spring);
-  }
-
-  html.can-reveal .stagger-children.is-in > .motion-item:nth-child(2) { transition-delay: var(--motion-stagger); }
-  html.can-reveal .stagger-children.is-in > .motion-item:nth-child(3) { transition-delay: calc(var(--motion-stagger) * 2); }
-  html.can-reveal .stagger-children.is-in > .motion-item:nth-child(4) { transition-delay: calc(var(--motion-stagger) * 3); }
-  html.can-reveal .stagger-children.is-in > .motion-item:nth-child(5) { transition-delay: calc(var(--motion-stagger) * 4); }
-  html.can-reveal .stagger-children.is-in > .motion-item:nth-child(6) { transition-delay: calc(var(--motion-stagger) * 5); }
-  html.can-reveal .stagger-children.is-in > .motion-item:nth-child(7) { transition-delay: calc(var(--motion-stagger) * 6); }
-  html.can-reveal .stagger-children.is-in > .motion-item:nth-child(n + 8) { transition-delay: calc(var(--motion-stagger) * 7); }
-
-  html.can-reveal .stagger-children.is-in > .motion-item.surface-card:hover,
-  html.can-reveal .stagger-children.is-in > .motion-item.surface-card:focus-within {
-    transform: translateY(-4px);
-  }
-
-  html.can-reveal .stagger-children.is-in > a.motion-item.interactive-lift:hover,
-  html.can-reveal .stagger-children.is-in > a.motion-item.interactive-lift:focus-visible {
-    transform: translateY(-3px);
-  }
-
-  .hero-in {
-    animation: rise var(--motion-duration-emphasis) var(--motion-ease-out) both;
-  }
-
-  .hero-in-2 { animation-delay: 70ms; }
-  .hero-in-3 { animation-delay: 140ms; }
-  .hero-in-4 { animation-delay: 210ms; }
-
-  .media-settle {
-    animation: media-settle var(--motion-duration-emphasis) var(--motion-ease-out) both;
-  }
-
-  .interactive-lift {
-    transition:
-      transform var(--motion-duration-fast) var(--motion-ease-out),
-      border-color var(--motion-duration-fast) var(--motion-ease-standard),
-      color var(--motion-duration-fast) var(--motion-ease-standard);
-  }
-
-  a.interactive-lift:hover,
-  a.interactive-lift:focus-visible {
-    transform: translateY(-3px);
-  }
 
   .press-feedback:active:not(:disabled) {
     transform: translateY(1px);
@@ -1144,28 +1015,6 @@ picture {
   }
 }
 
-@keyframes rise {
-  from {
-    opacity: 0.55;
-    transform: translateY(10px);
-  }
-
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
-
-@keyframes media-settle {
-  from { opacity: 0.78; }
-  to { opacity: 1; }
-}
-
-@keyframes line-grow-x {
-  from { transform: scaleX(0); }
-  to { transform: scaleX(1); }
-}
-
 @keyframes dialog-in {
   from {
     opacity: 0.72;
@@ -1181,12 +1030,6 @@ picture {
 @keyframes dialog-fade {
   from { opacity: 0; }
   to { opacity: 1; }
-}
-
-@keyframes floaty {
-  0%,
-  100% { transform: translateY(0); }
-  50% { transform: translateY(-10px); }
 }
 
 @keyframes spin {
@@ -1214,10 +1057,6 @@ picture {
 }
 
 @media (width < 64rem) {
-
-  .hall-depth {
-    display: none;
-  }
 
   .hero-art img {
     width: 100%;
@@ -1263,10 +1102,6 @@ picture {
     margin-left: 0;
     aspect-ratio: 16 / 9;
     object-position: 62% center;
-  }
-
-  .hero-stage {
-    border-radius: 10px;
   }
 }
 
@@ -1581,64 +1416,6 @@ picture {
   }
 }
 
-.hero-stage-3d {
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  overflow: hidden;
-  pointer-events: none;
-  background:
-    linear-gradient(115deg, rgba(18, 12, 32, 0.2), transparent 42%),
-    linear-gradient(180deg, rgba(9, 7, 19, 0.08), rgba(9, 7, 19, 0.2));
-}
-
-.hero-stage-3d.is-band {
-  height: min(40rem, 78vh);
-  bottom: auto;
-}
-
-.stage-world {
-  position: absolute;
-  top: 6%;
-  right: 2%;
-  width: min(44rem, 58%);
-  height: 86%;
-  transform-style: preserve-3d;
-  perspective: 1100px;
-}
-
-.hero-stage-scrim {
-  position: absolute;
-  inset: 0;
-  z-index: 3;
-  background: linear-gradient(90deg, rgba(9, 7, 19, 0.92) 0%, rgba(9, 7, 19, 0.72) 38%, rgba(9, 7, 19, 0.2) 68%, rgba(9, 7, 19, 0.08) 100%);
-}
-
-.hero-stage-3d.is-quiet .hero-stage-scrim {
-  background: linear-gradient(90deg, rgba(9, 7, 19, 0.72) 0%, rgba(9, 7, 19, 0.28) 48%, rgba(9, 7, 19, 0.45) 100%);
-}
-
-.hero-stage-3d[data-hero-stage="workspace"] .hero-stage-scrim {
-  background: linear-gradient(90deg, rgba(9, 7, 19, 0.88) 0%, rgba(9, 7, 19, 0.42) 36%, rgba(9, 7, 19, 0.12) 100%);
-}
-
-.hero-stage-canvas {
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  mask-image: linear-gradient(90deg, transparent 0%, transparent 46%, #000 68%, #000 100%);
-  -webkit-mask-image: linear-gradient(90deg, transparent 0%, transparent 46%, #000 68%, #000 100%);
-}
-
-.hero-stage-3d.is-live .hero-stage-canvas { opacity: 1; }
-.hero-stage-3d.is-live.is-quiet .hero-stage-canvas { opacity: 0.38; }
-.hero-stage-3d.is-live .stage-world { opacity: 0; }
-
-.stage-world .mod,
-.stage-world .plate,
 .room-floor,
 .room-wall,
 .room-desk,
@@ -1649,46 +1426,6 @@ picture {
     linear-gradient(180deg, rgba(255, 255, 255, 0.07), transparent 34%),
     linear-gradient(160deg, #2a1b4a, #120c22 68%);
   box-shadow: 0 22px 40px rgba(0, 0, 0, 0.32);
-}
-
-.stage-world .mod,
-.stage-world .plate {
-  width: 9.5rem;
-  min-height: 6.4rem;
-  padding: 0.85rem 0.9rem 1rem;
-  border-radius: 12px;
-}
-
-.stage-world .mod b {
-  display: block;
-  color: #e8dcc4;
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-.stage-world .mod i {
-  display: block;
-  height: 0.35rem;
-  margin-top: 0.55rem;
-  border-radius: 2px;
-  background: rgba(245, 240, 232, 0.16);
-}
-
-.stage-world .mod i:nth-of-type(2) { width: 72%; }
-.stage-world .mod i:nth-of-type(3) { width: 84%; }
-
-.stage-world .plate {
-  overflow: hidden;
-  padding: 0;
-}
-
-.stage-world .plate img {
-  display: block;
-  width: 100%;
-  height: 7.2rem;
-  object-fit: cover;
 }
 
 .scene-architecture .mod-1 { left: 4%; top: 14%; transform: rotateY(18deg) translateZ(30px); }
@@ -1761,32 +1498,6 @@ picture {
 .room-screen i { display: block; height: 0.35rem; background: rgba(245, 240, 232, 0.2); }
 
 .service-hero { position: relative; }
-.service-hero > :not(.hero-stage-3d) { position: relative; z-index: 1; }
-
-@media (prefers-reduced-motion: no-preference) {
-  .hero-stage-canvas,
-  .stage-world { transition: opacity 480ms ease; }
-}
-
-@media (width < 48rem) {
-  .stage-world {
-    top: auto;
-    right: -8%;
-    bottom: -6%;
-    width: 88%;
-    height: 46%;
-    opacity: 0.55;
-  }
-
-  .hero-stage-scrim {
-    background: linear-gradient(180deg, rgba(9, 7, 19, 0.18) 0%, rgba(9, 7, 19, 0.78) 46%, rgba(9, 7, 19, 0.92) 100%);
-  }
-
-  .hero-stage-canvas {
-    mask-image: linear-gradient(180deg, transparent 0%, transparent 46%, #000 78%);
-    -webkit-mask-image: linear-gradient(180deg, transparent 0%, transparent 46%, #000 78%);
-  }
-}
 
 /* Homepage premium redesign */
 .home-hero {
@@ -2299,30 +2010,12 @@ picture {
   .home-showcase-panel.is-active.is-web {
     animation: home-panel-drift 10s ease-in-out infinite;
   }
-
-  html.can-reveal .home-process-track.section-divider-motion.await-reveal:not(.is-in)::before {
-    transform: scaleY(0);
-  }
-
-  html.can-reveal .home-process-track.section-divider-motion.is-in::before {
-    animation: line-grow var(--motion-duration-emphasis) var(--motion-ease-out) both;
-  }
 }
 
 @keyframes home-panel-drift {
   0%,
   100% { translate: 0 0; }
   50% { translate: 0 -4px; }
-}
-
-@media (min-width: 48rem) and (prefers-reduced-motion: no-preference) {
-  html.can-reveal .home-process-track.section-divider-motion.await-reveal:not(.is-in)::before {
-    transform: scaleX(0);
-  }
-
-  html.can-reveal .home-process-track.section-divider-motion.is-in::before {
-    animation: line-grow-x var(--motion-duration-emphasis) var(--motion-ease-out) both;
-  }
 }
 
 /* ==========================================================================
@@ -2516,27 +2209,6 @@ body {
 }
 
 /* Word masks. Titles rise through the line they sit on. */
-.w {
-  display: inline-block;
-  overflow: hidden;
-  padding-bottom: 0.16em;
-  margin-bottom: -0.16em;
-  vertical-align: top;
-}
-
-.w > span {
-  display: inline-block;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  html.can-reveal .await-reveal:not(.is-in) .w > span {
-    transform: translateY(118%);
-  }
-
-  html.can-reveal .is-in .w > span {
-    transition: transform 1.15s var(--ease-lux) calc(var(--i, 0) * 42ms);
-  }
-}
 
 /* Text link with a line that draws on hover */
 .lux-link {
@@ -2879,10 +2551,6 @@ a:hover > .logo-lockup .logo-mark {
   transition: opacity 1.2s var(--ease-lux);
 }
 
-html.vx-live .photo-hero::before {
-  opacity: 0;
-}
-
 @media (min-width: 48rem) {
   .photo-hero::before {
     content: "";
@@ -2990,62 +2658,11 @@ html.vx-live .photo-hero::before {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .photo-hero {
-    animation: hero-iris 2.4s var(--ease-iris) 0.15s both;
-  }
-
-  .photo-hero-img {
-    animation: hero-settle 4.2s var(--ease-lux) 0.15s both;
-  }
 
   .photo-hero-foot::before {
     animation: rule-draw 1.8s var(--ease-lux) 1.5s both;
   }
 
-  .photo-hero-title .w > span {
-    animation: word-rise 1.25s var(--ease-lux) calc(1.15s + var(--i, 0) * 60ms) both;
-  }
-
-  .photo-hero-copy .hero-in {
-    animation: hero-fade 1.2s var(--ease-lux) 1.75s both;
-  }
-
-  .photo-hero-copy .eyebrow.hero-in {
-    animation-delay: 1.05s;
-  }
-
-  .photo-hero-copy .hero-in-4 {
-    animation-delay: 1.95s;
-  }
-
-  .site-header.is-overlay {
-    animation: hero-fade 1.2s var(--ease-lux) 1.7s both;
-  }
-
-  [data-iris="wait"],
-  [data-iris="wait"] * {
-    animation-play-state: paused !important;
-  }
-}
-
-@keyframes hero-iris {
-  from { clip-path: circle(0 at var(--hx) var(--hy)); }
-  to { clip-path: circle(150vmax at var(--hx) var(--hy)); }
-}
-
-@keyframes hero-settle {
-  from { scale: 1.09; }
-  to { scale: 1; }
-}
-
-@keyframes word-rise {
-  from { transform: translateY(118%); }
-  to { transform: none; }
-}
-
-@keyframes hero-fade {
-  from { opacity: 0; transform: translateY(14px); }
-  to { opacity: 1; transform: none; }
 }
 
 @keyframes rule-draw {
@@ -3073,13 +2690,6 @@ html.vx-live .photo-hero::before {
 }
 
 /* Words light up by opacity, so their colour always follows the section palette without lag. */
-.lux-lead .sw {
-  transition: opacity 0.5s linear;
-}
-
-.lux-lead.is-armed .sw:not(.is-lit) {
-  opacity: 0.3;
-}
 
 .lux-intro-body .support {
   max-width: 34rem;
@@ -3238,23 +2848,6 @@ html.vx-live .photo-hero::before {
   max-width: 34rem;
   color: var(--color-muted);
   transition: color 0.6s var(--ease-lux);
-}
-
-.spec-list.is-armed .spec-title {
-  color: rgba(245, 240, 232, 0.74);
-}
-
-.spec-list.is-armed .spec-row.is-current .spec-title {
-  color: var(--color-paper);
-  translate: 0.4rem 0;
-}
-
-.spec-list.is-armed .spec-row.is-current .spec-text {
-  color: #d9d2da;
-}
-
-.spec-list.is-armed .spec-row.is-current::after {
-  transform: scaleX(1);
 }
 
 @media (min-width: 64rem) {
@@ -3548,109 +3141,13 @@ html.vx-live .photo-hero::before {
   }
 }
 
-.work-progress {
-  display: none;
-}
-
 /* Horizontal gallery, 1024 px and up, armed by luxe-motion.ts only. The rail is as tall as the
    track is wide, the pin sticks for that distance, and the track moves by transform alone.
    overflow: clip, not hidden, so focusing a card can never scroll the pin sideways. */
-.lux-work.is-horizontal {
-  padding-bottom: clamp(0.5rem, 1.5vw, 1.5rem);
-}
-
-.is-horizontal .work-rail {
-  height: var(--rail-h, 100svh);
-}
-
-.is-horizontal .work-pin {
-  /* Height of a website screen. luxe-motion.ts replaces this estimate with a measured value. */
-  --img-h: min(clamp(9rem, calc(100svh - var(--header-h, 5.5rem) - 19.5rem), 34rem), calc(62vw * 9 / 16));
-  position: sticky;
-  top: 0;
-  display: flex;
-  height: 100svh;
-  flex-direction: column;
-  justify-content: center;
-  overflow: clip;
-  padding-top: var(--header-h, 5.5rem);
-  padding-bottom: 1.25rem;
-}
-
-.is-horizontal .work-gallery {
-  display: flex;
-  width: max-content;
-  align-items: flex-start;
-  gap: clamp(1.75rem, 3vw, 3.25rem);
-  margin-top: 0;
-  transform: translate3d(var(--work-x, 0px), 0, 0);
-  will-change: transform;
-}
-
-.is-horizontal .portfolio-card {
-  flex: none;
-  width: calc(var(--img-h) * 16 / 9);
-}
-
-.is-horizontal .portfolio-card[data-layout="mobile"] {
-  width: max(calc((var(--img-h) + 2.1rem) * 0.72), 21rem);
-}
 
 /* Card text is never clamped: luxe-motion.ts sizes --img-h to what the tallest card's text leaves. */
-.is-horizontal .project-title {
-  font-size: clamp(1.4rem, 1.75vw, 2rem);
-}
-
-.is-horizontal .shot-frame-mobile {
-  height: calc(var(--img-h) + var(--bar-h));
-}
-
-.is-horizontal .work-progress {
-  display: block;
-  flex: none;
-  margin-top: clamp(1rem, 2.5vh, 1.75rem);
-}
-
-.work-progress-bar {
-  position: relative;
-  display: block;
-  height: 2px;
-  overflow: hidden;
-  border-radius: 2px;
-  background: var(--rule);
-}
-
-.work-progress-bar::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: var(--accent);
-  transform: scaleX(var(--work-p, 0));
-  transform-origin: left;
-}
 
 /* Cards rise a little as the list reaches them. Transform only, never hidden. */
-@media (prefers-reduced-motion: no-preference) {
-  .reveal-plate .project-body,
-  .reveal-plate .shot-frame {
-    transition: transform 1.1s var(--ease-lux);
-  }
-
-  .reveal-plate .project-body {
-    transition-delay: 0.08s;
-  }
-
-  html.can-reveal .reveal-plate.await-reveal:not(.is-in) :is(.shot-frame, .project-body) {
-    transform: translateY(22px);
-  }
-
-  /* No transition either: the gallery measures the cards the moment it arms. */
-  .is-horizontal .reveal-plate :is(.shot-frame, .project-body) {
-    transform: none !important;
-    transition: none !important;
-  }
-}
-
 /* Process: a real sequence, so it keeps its numbers and gets a line that fills
    -------------------------------------------------------------------------- */
 .process-track {
@@ -3721,14 +3218,6 @@ html.vx-live .photo-hero::before {
   color: var(--color-muted);
   font-size: 1rem;
   line-height: 1.6;
-}
-
-.process-track.is-armed .process-step:not(.is-lit)::before {
-  background: var(--color-ink);
-}
-
-.process-track.is-armed .process-step:not(.is-lit) .process-num {
-  color: rgba(232, 220, 196, 0.34);
 }
 
 @media (min-width: 80rem) {
@@ -4071,11 +3560,6 @@ html.vx-live .photo-hero::before {
       transform 2.2s var(--ease-lux),
       opacity 2.2s var(--ease-lux);
   }
-
-  html.can-reveal .await-reveal:not(.is-in) .cta-glow {
-    opacity: 0.35;
-    transform: translateY(22%) scaleY(0.8);
-  }
 }
 
 /* Footer
@@ -4142,11 +3626,6 @@ figcaption .badge {
   transform: none;
 }
 
-html.can-reveal .stagger-children.is-in > .motion-item.surface-card:hover,
-html.can-reveal .stagger-children.is-in > .motion-item.surface-card:focus-within {
-  transform: none;
-}
-
 .icon-tile {
   border: 0;
   border-radius: 0;
@@ -4184,49 +3663,8 @@ html.can-reveal .stagger-children.is-in > .motion-item.surface-card:focus-within
   pointer-events: none;
 }
 
-html.vx-live .photo-hero-bleed,
-html.vx-live .photo-hero {
-  background: transparent;
-}
-
 .photo-hero-img {
   transition: opacity 1.2s var(--ease-lux);
-}
-
-html.vx-live .photo-hero-img {
-  opacity: 0;
-}
-
-/* Depth in the page (CSS 3D)
-   Image containers and decorative layers move in real perspective; paragraphs and small text
-   stay flat and sharp. Everything here waits for html.can-reveal, which is only set with
-   JavaScript and without reduced motion, so those visitors keep the flat design. Only
-   transform and opacity animate.
-   -------------------------------------------------------------------------- */
-@media (prefers-reduced-motion: no-preference) {
-  /* Process: lit markers are gold spheres sitting forward in space with a cast shadow; unlit ones
-     recede. The gold line floats over its own shadow. */
-  html.can-reveal .process-track::before {
-    box-shadow: 0 10px 12px rgba(0, 0, 0, 0.55);
-  }
-
-  html.can-reveal .process-track::after {
-    box-shadow: 0 0 14px rgba(201, 163, 95, 0.45), 0 10px 12px rgba(0, 0, 0, 0.5);
-  }
-
-  html.can-reveal .process-step::before {
-    border-color: rgba(201, 163, 95, 0.7);
-    background: radial-gradient(circle at 34% 30%, #fff6df 0%, #f0d9a6 22%, #c9a35f 55%, #6f4c1f 100%);
-    box-shadow: 0 12px 9px -5px rgba(0, 0, 0, 0.75);
-    transform: perspective(500px) translateZ(14px);
-    transition: transform 0.9s var(--ease-lux);
-  }
-
-  html.can-reveal .process-track.is-armed .process-step:not(.is-lit)::before {
-    background: radial-gradient(circle at 34% 30%, #4a3a52 0%, #1a1422 60%, #0d0a14 100%);
-    box-shadow: 0 4px 5px -3px rgba(0, 0, 0, 0.6);
-    transform: perspective(500px) translateZ(-18px);
-  }
 }
 
 /* Keyboard focus on the homepage never lands under the fixed header. */
@@ -4242,83 +3680,9 @@ html:has(.lux-work) [id] {
    One fixed canvas over the hovered image, below the header. While it is on, that card's CSS
    hover scale is off so the real image underneath matches the canvas exactly.
    -------------------------------------------------------------------------- */
-.liquid-canvas {
-  position: fixed;
-  top: 0;
-  left: 0;
-  z-index: 30;
-  display: block;
-  max-width: none;
-  opacity: 0;
-  pointer-events: none;
-  transition: opacity 0.25s linear;
-  will-change: transform;
-}
-
-.liquid-canvas.is-on {
-  opacity: 1;
-}
-
-.vt-leaving .liquid-canvas {
-  opacity: 0 !important;
-  transition: none;
-}
-
-[data-liquid] .portfolio-card.is-liquid .shot-frame img {
-  scale: 1;
-  transition: none;
-}
 
 /* "View" label over project images (mouse only, no reduced motion). The native cursor is hidden
    only where the label stands in for it. */
-.view-cursor {
-  position: fixed;
-  top: 0;
-  left: 0;
-  z-index: 35;
-  display: grid;
-  width: 4.5rem;
-  height: 4.5rem;
-  margin: -2.25rem 0 0 -2.25rem;
-  place-items: center;
-  border-radius: 50%;
-  background: rgba(9, 7, 19, 0.82);
-  color: #f5f0e8;
-  font-size: 0.82rem;
-  font-weight: 500;
-  letter-spacing: 0.02em;
-  opacity: 0;
-  pointer-events: none;
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
-}
-
-.view-cursor::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border: 1px solid rgba(232, 220, 196, 0.55);
-  border-radius: inherit;
-  transform: scale(0.6);
-  transition: transform 0.45s var(--ease-lux);
-}
-
-.view-cursor.is-on {
-  opacity: 1;
-  transition: opacity 0.2s linear;
-}
-
-.view-cursor.is-on::after {
-  transform: scale(1);
-}
-
-.vt-leaving .view-cursor {
-  opacity: 0;
-}
-
-html.view-cursor-on [data-liquid] .shot-frame {
-  cursor: none;
-}
 
 /* Cross-document morph from a project card to its case study, and back. Only the project being
    opened keeps its name (BaseLayout.astro). Both snapshots fill the moving box with object-fit:
@@ -4345,19 +3709,6 @@ html.view-cursor-on [data-liquid] .shot-frame {
 
 /* Decoding labels: the real text keeps its place (transparent, still read by screen readers) and
    the settling glyphs sit over it, so nothing reflows. */
-.decode {
-  position: relative;
-  color: transparent;
-}
-
-.decode-mask {
-  position: absolute;
-  top: 0;
-  left: 0;
-  color: var(--accent);
-  white-space: nowrap;
-  pointer-events: none;
-}
 
 /* Homepage rhythm
    About 30% less vertical space than the inner pages.
@@ -4390,113 +3741,14 @@ html.view-cursor-on [data-liquid] .shot-frame {
    blend and at or above 5.5:1 whenever the scroll stops. Without JavaScript the work section keeps
    its own solid ivory.
    -------------------------------------------------------------------------- */
-html.tone-armed {
-  --tone-delay: 0.357s;
-  --tone-ease: cubic-bezier(0.8, 0, 0.2, 1);
-}
-
-html.tone-armed[data-tone="paper"] {
-  --tone-delay: 0.345s;
-}
-
-html.tone-armed .page-glow {
-  transition: background-color 0.7s var(--tone-ease);
-}
-
-html.tone-armed .page-glow::before {
-  transition: opacity 0.7s var(--tone-ease);
-}
-
-html.tone-armed[data-tone="paper"] .page-glow {
-  background-color: var(--color-paper);
-}
-
-html.tone-armed[data-tone="paper"] .page-glow::before {
-  opacity: 0;
-}
-
-html.tone-armed .lux-work {
-  background-color: transparent;
-}
 
 /* Over ivory the translucent header bar would turn grey; keep it ink. */
-html.tone-armed[data-tone="paper"] .site-header.is-scrolled {
-  background: rgba(9, 7, 19, 0.94);
-}
-
-html.tone-armed:not([data-tone="paper"]) .lux-work {
-  --fg: #f5f0e8;
-  --fg-soft: #cfc8d3;
-  --fg-muted: #a9a1b5;
-  --fg-faint: rgba(245, 240, 232, 0.3);
-  --accent: #c9a35f;
-  --link: #e8dcc4;
-  --rule: rgba(232, 220, 196, 0.16);
-  --focus: #c9a35f;
-  --btn-line: rgba(232, 220, 196, 0.34);
-  --btn-bg: rgba(9, 7, 19, 0.28);
-  --btn-fg: #f5f0e8;
-  --btn-hover-bg: #e8dcc4;
-  --btn-hover-fg: #090713;
-  --panel: #15111f;
-  --frame-line: rgba(232, 220, 196, 0.14);
-  --shot-shadow: 0 2px 6px rgba(0, 0, 0, 0.35), 0 30px 60px -30px rgba(0, 0, 0, 0.85);
-}
-
-html.tone-armed[data-tone="paper"] .tone-follow {
-  --fg: #090713;
-  --fg-soft: #3f3846;
-  --fg-muted: #5c5463;
-  --fg-faint: rgba(9, 7, 19, 0.28);
-  --accent: var(--color-bronze);
-  --link: #090713;
-  --rule: rgba(9, 7, 19, 0.16);
-  --focus: var(--color-bronze);
-  --btn-line: #6b6372;
-  --btn-bg: rgba(245, 240, 232, 0);
-  --btn-fg: #090713;
-  --btn-hover-bg: #090713;
-  --btn-hover-fg: #f5f0e8;
-}
-
-.tone-follow {
-  color: var(--fg);
-}
 
 /* The first armed frame takes its palette at once, so a page opened on the work section never fades
    its text in from the no-JavaScript palette. */
-html.tone-armed.tone-instant :is(.lux-work, .tone-follow),
-html.tone-armed.tone-instant .page-glow,
-html.tone-armed.tone-instant .page-glow::before {
-  transition: none !important;
-}
 
 /* While a blend runs, colours inside these sections switch with the palette, not on their own
    hover timings (buttons fade colour over 0.4 s), so nothing lags behind the flip. */
-html.tone-switching :is(.lux-work, .tone-follow) *,
-html.tone-switching :is(.lux-work, .tone-follow) *::before,
-html.tone-switching :is(.lux-work, .tone-follow) *::after {
-  transition-property: transform, opacity, scale, translate, clip-path, background-size !important;
-}
-
-html.tone-armed :is(.lux-work, .tone-follow) {
-  transition:
-    --fg 1ms steps(1, end) var(--tone-delay),
-    --fg-soft 1ms steps(1, end) var(--tone-delay),
-    --fg-muted 1ms steps(1, end) var(--tone-delay),
-    --fg-faint 1ms steps(1, end) var(--tone-delay),
-    --accent 1ms steps(1, end) var(--tone-delay),
-    --link 1ms steps(1, end) var(--tone-delay),
-    --rule 1ms steps(1, end) var(--tone-delay),
-    --focus 1ms steps(1, end) var(--tone-delay),
-    --btn-line 1ms steps(1, end) var(--tone-delay),
-    --btn-bg 1ms steps(1, end) var(--tone-delay),
-    --btn-fg 1ms steps(1, end) var(--tone-delay),
-    --btn-hover-bg 1ms steps(1, end) var(--tone-delay),
-    --btn-hover-fg 1ms steps(1, end) var(--tone-delay),
-    --panel 0.7s var(--tone-ease),
-    --frame-line 0.7s var(--tone-ease);
-}
 
 /* Inner pages: About, Work, Process, Team, Contact
    The homepage's type, gold labels, thin rules, image framing and motion on the plain page
@@ -4531,14 +3783,6 @@ html.tone-armed :is(.lux-work, .tone-follow) {
 
 /* A word longer than the line (large text on a narrow phone) wraps inside its mask instead of
    pushing the page sideways. */
-.inner-title .w,
-.inner-title .w > span {
-  max-width: 100%;
-}
-
-.inner-title .w > span {
-  overflow-wrap: anywhere;
-}
 
 .inner-hero-split .inner-title {
   font-size: clamp(2.8rem, 5.6vw, 5.8rem);
@@ -4608,10 +3852,6 @@ html.tone-armed :is(.lux-work, .tone-follow) {
 
 /* The gold label's decode overlay wraps with its label, so a label that wraps with large text on
    a phone never sticks out past the screen edge while it decodes. */
-:is(.inner-hero, .contact-page) .decode-mask {
-  right: 0;
-  white-space: normal;
-}
 
 /* The section right after a hero starts close to it, so the content stays in the first view. */
 .section.inner-next {
@@ -5053,17 +4293,11 @@ html.tone-armed :is(.lux-work, .tone-follow) {
 
 /* Entrances: titles rise word by word, the rule draws, the photo settles. Once, on load. */
 @media (prefers-reduced-motion: no-preference) {
-  .inner-title .w > span {
-    animation: word-rise 1.15s var(--ease-lux) calc(0.12s + var(--i, 0) * 55ms) both;
-  }
 
   .inner-hero-compact .inner-hero-grid::after {
     animation: rule-draw 1.4s var(--ease-lux) 0.35s both;
   }
 
-  .about-photo img {
-    animation: hero-settle 2.6s var(--ease-lux) 0.1s both;
-  }
 }
 
 /* All pages: open layouts, type floor, footer and profiles
@@ -6630,12 +5864,7 @@ html:has(.bio[open]) {
     display: none !important;
   }
 
-  html.vx-live .photo-hero-img {
-    opacity: 1 !important;
-  }
-
   .photo-hero,
-  .w > span,
   .home-film-stage {
     clip-path: none !important;
     transform: none !important;
@@ -6663,8 +5892,6 @@ html:has(.bio[open]) {
   .btn:hover,
   .btn:active,
   .btn:hover .arrow,
-  .interactive-lift:hover,
-  .interactive-lift:focus-visible,
   .press-feedback:active {
     transform: none;
   }
@@ -6674,4 +5901,431 @@ html:has(.bio[open]) {
     scale: 1;
     translate: none;
   }
+}
+
+/* ==========================================================================
+   Lobby, refined
+   One signature moment, the gold ring drawn around the lobby halo, and quiet everywhere else.
+   Every other motion on the site answers the visitor: hovers, the menu, the people wall, the
+   work index, the reading ring, page-to-page morphs. Nothing is hidden while it waits to animate.
+   ========================================================================== */
+
+:root {
+  /* One section rhythm for every page, a little roomier than before. */
+  --section-space: clamp(4.25rem, 8.5vw, 8.75rem);
+  --ring-gold: #e6c78c;
+  --ring-light: rgba(255, 216, 160, 0.95);
+  --ease-draw: cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.section,
+.home-flow .section,
+.lux-work {
+  padding-block: var(--section-space);
+}
+
+/* Hero ring
+   The photo sits in .photo-hero-canvas, a box computed to be exactly the photo's rendered size
+   (what object-fit: cover would draw), so the ring SVG in the photo's own pixel grid lands on the
+   halo pendant at every ratio. Browsers without container units keep the plain cover image and
+   skip the ring.
+   -------------------------------------------------------------------------- */
+.photo-hero-stage,
+.photo-hero-canvas {
+  position: absolute;
+  inset: 0;
+}
+
+.photo-hero-stage {
+  overflow: hidden;
+}
+
+.hero-halo {
+  display: none;
+}
+
+@supports (width: 1cqw) {
+  .photo-hero-stage {
+    --ox: 0.86;
+    --oy: 0.5;
+    container-type: size;
+  }
+
+  .photo-hero-canvas {
+    inset: auto;
+    width: max(100cqw, 100cqh * 1813 / 868);
+    aspect-ratio: 1813 / 868;
+    left: calc((100cqw - max(100cqw, 100cqh * 1813 / 868)) * var(--ox));
+    top: calc((100cqh - max(100cqw * 868 / 1813, 100cqh)) * var(--oy));
+  }
+
+  .photo-hero-canvas .photo-hero-img {
+    left: 0;
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+    object-fit: fill;
+    translate: none;
+  }
+
+  .hero-halo {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    mix-blend-mode: screen;
+    pointer-events: none;
+  }
+
+  @media (min-width: 48rem) {
+    .photo-hero-stage {
+      --ox: 0.92;
+    }
+  }
+
+  /* Desktop: the photo's box is wider than the hero and anchored right, as before, so the round
+     wall logo stays out of frame while the sign, the halo and the desk stay in. */
+  @media (min-width: 64rem) {
+    .photo-hero-stage {
+      left: auto;
+      width: calc(100% * 1813 / 1233);
+      --ox: 1;
+      --oy: 0.42;
+    }
+  }
+}
+
+.halo-ring {
+  fill: none;
+  stroke: var(--ring-gold);
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+
+.halo-ring-glow {
+  stroke: var(--ring-light);
+  stroke-width: 7;
+  opacity: 0.4;
+}
+
+.halo-bloom {
+  opacity: 0.5;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  /* 0.3 s: the ring starts at the pendant's left end and draws over its far side.
+     1.7 s: the halo's light rises as the ring closes.
+     1.6 s: a soft light passes once across the headline. Then everything holds still. */
+  .halo-ring {
+    animation: halo-draw 2.1s var(--ease-draw) 0.3s both;
+  }
+
+  .halo-ring-glow {
+    animation:
+      halo-draw 2.1s var(--ease-draw) 0.3s both,
+      halo-glow 3.2s ease 0.3s both;
+  }
+
+  .halo-bloom {
+    animation: halo-bloom 2.6s var(--ease-lux) 1.7s both;
+  }
+
+  @supports ((-webkit-background-clip: text) or (background-clip: text)) {
+    .photo-hero-title {
+      background-image: linear-gradient(
+        100deg,
+        var(--color-paper) 0%,
+        var(--color-paper) 43%,
+        #f0d29b 47.5%,
+        #fff7e8 50%,
+        #f0d29b 52.5%,
+        var(--color-paper) 57%,
+        var(--color-paper) 100%
+      );
+      background-size: 320% 100%;
+      background-position: 100% 0;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: hero-sweep 1.8s cubic-bezier(0.45, 0, 0.2, 1) 1.6s both;
+    }
+  }
+}
+
+@media (forced-colors: active) {
+  .photo-hero-title {
+    background: none;
+    -webkit-text-fill-color: currentColor;
+  }
+
+  .hero-halo {
+    display: none;
+  }
+}
+
+@keyframes halo-draw {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes halo-glow {
+  0% { opacity: 0; }
+  60% { opacity: 1; }
+  100% { opacity: 0.4; }
+}
+
+@keyframes halo-bloom {
+  0% { opacity: 0; }
+  40% { opacity: 1; }
+  100% { opacity: 0.5; }
+}
+
+@keyframes hero-sweep {
+  from { background-position: 100% 0; }
+  to { background-position: 0 0; }
+}
+
+/* Selected work
+   Phones and tablets: one generous column. From 1024 px an index of the projects stays beside
+   them, and the ring marks the one being read. The section stays ivory paper, solid.
+   -------------------------------------------------------------------------- */
+.work-showcase {
+  margin-top: clamp(2.5rem, 5vw, 4.75rem);
+}
+
+.work-toc {
+  display: none;
+}
+
+.work-plates {
+  display: grid;
+  gap: clamp(3.75rem, 8vw, 7.5rem);
+}
+
+.work-plate .project-title {
+  font-size: clamp(1.75rem, 2.6vw, 2.75rem);
+}
+
+.work-plate .project-summary {
+  max-width: 42rem;
+  font-size: 1.0625rem;
+}
+
+@media (min-width: 64rem) {
+  .work-showcase {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: var(--col-gap);
+    align-items: start;
+  }
+
+  .work-toc {
+    position: sticky;
+    top: 7.5rem;
+    display: block;
+    grid-column: 1 / 4;
+  }
+
+  .work-plates {
+    grid-column: 4 / 13;
+  }
+
+  .work-plate .project-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    column-gap: 2.5rem;
+    padding-top: 1.5rem;
+  }
+
+  .work-plate .project-body > * {
+    grid-column: 1;
+  }
+
+  .work-plate .project-foot {
+    grid-column: 1 / -1;
+  }
+}
+
+.work-toc ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--rule);
+}
+
+.work-toc li {
+  border-bottom: 1px solid var(--rule);
+}
+
+.work-toc a {
+  display: grid;
+  grid-template-columns: 1.25rem minmax(0, 1fr);
+  column-gap: 0.9rem;
+  row-gap: 0.1rem;
+  padding-block: 1.05rem;
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.work-toc .ring-mark {
+  grid-row: 1 / span 2;
+  margin-top: 0.35rem;
+}
+
+.work-toc-name {
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  line-height: 1.2;
+  transition: color 0.5s var(--ease-lux);
+}
+
+.work-toc-meta {
+  color: var(--fg-muted);
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.work-toc.is-armed a:not(.is-current) .work-toc-name {
+  color: var(--fg-soft);
+}
+
+.work-toc a:hover .work-toc-name,
+.work-toc a:focus-visible .work-toc-name {
+  color: var(--fg);
+}
+
+.work-plate.is-current .shot-frame::after {
+  border-color: var(--accent);
+}
+
+/* The ring at text size. */
+.ring-mark {
+  display: inline-block;
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--accent);
+}
+
+.ring-mark svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.ring-mark-dot {
+  fill: currentColor;
+  opacity: 0.45;
+  transition: opacity 0.4s ease;
+}
+
+.ring-mark-ring {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 0.9s var(--ease-draw);
+}
+
+.is-current > .ring-mark .ring-mark-ring {
+  stroke-dashoffset: 0;
+}
+
+.is-current > .ring-mark .ring-mark-dot,
+a:hover > .ring-mark .ring-mark-dot,
+a:focus-visible > .ring-mark .ring-mark-dot {
+  opacity: 1;
+}
+
+/* Reading ring (case studies): fills as the page is read; returns to the top. */
+.reading-ring {
+  position: fixed;
+  right: clamp(1rem, 2.5vw, 2rem);
+  bottom: clamp(1rem, 2.5vw, 2rem);
+  z-index: 40;
+  display: grid;
+  width: 3.25rem;
+  height: 3.25rem;
+  place-items: center;
+  border-radius: 50%;
+  background: rgba(9, 7, 19, 0.78);
+  color: var(--color-paper);
+  opacity: 0;
+  visibility: hidden;
+  translate: 0 0.5rem;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  transition:
+    opacity 0.4s ease,
+    translate 0.5s var(--ease-lux),
+    visibility 0s linear 0.4s;
+}
+
+.reading-ring.is-visible {
+  opacity: 1;
+  visibility: visible;
+  translate: 0 0;
+  transition:
+    opacity 0.4s ease,
+    translate 0.5s var(--ease-lux),
+    visibility 0s;
+}
+
+.reading-ring-dial {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  rotate: -90deg;
+  overflow: visible;
+}
+
+.reading-ring-track,
+.reading-ring-fill {
+  fill: none;
+  stroke-width: 1.6;
+}
+
+.reading-ring-track {
+  stroke: rgba(232, 220, 196, 0.2);
+}
+
+.reading-ring-fill {
+  stroke: var(--ring-gold);
+  stroke-linecap: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: calc(1 - var(--read, 0));
+}
+
+.reading-ring-arrow {
+  width: 1.05rem;
+  height: 1.05rem;
+}
+
+.reading-ring:hover .reading-ring-track,
+.reading-ring:focus-visible .reading-ring-track {
+  stroke: rgba(232, 220, 196, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reading-ring,
+  .reading-ring.is-visible {
+    translate: none;
+  }
+}
+
+@media print {
+  .reading-ring {
+    display: none;
+  }
+}
+
+/* The scrolled header stays ink over the ivory work section instead of turning grey. */
+.site-header.is-scrolled {
+  background: rgba(9, 7, 19, 0.94);
 }

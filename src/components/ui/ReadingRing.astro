@@ -1,0 +1,16 @@
+---
+/**
+ * Case-study reading ring: fills as the page is read and returns to the top. luxe-motion.ts sets
+ * --read and shows it once the hero has scrolled away; without JavaScript it stays hidden.
+ */
+---
+
+<a class="reading-ring" href="#main" aria-label="Back to top" data-reading-ring>
+  <svg class="reading-ring-dial" viewBox="0 0 52 52" aria-hidden="true" focusable="false">
+    <circle class="reading-ring-track" cx="26" cy="26" r="24.5"></circle>
+    <circle class="reading-ring-fill" cx="26" cy="26" r="24.5" pathLength="1"></circle>
+  </svg>
+  <svg class="reading-ring-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M12 19V5M6 11l6-6 6 6"></path>
+  </svg>
+</a>
