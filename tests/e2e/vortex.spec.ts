@@ -1,0 +1,45 @@
+import { expect, test } from "@playwright/test";
+
+const routes = ["/", "/about/", "/portfolio/", "/portfolio/gowabi/", "/portfolio/medastare/", "/process/", "/team/", "/team/founder-ceo/", "/contact/", "/privacy/", "/terms/"];
+
+for (const route of routes) {
+  test(`${route} renders one heading and fits a phone screen`, async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    const res = await page.goto(route);
+    expect(res?.status()).toBe(200);
+    await expect(page.locator("h1")).toHaveCount(1);
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    expect(overflow).toBeLessThanOrEqual(0);
+  });
+}
+
+test("menu opens and closes on a phone", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Open menu" }).click();
+  await expect(page.locator("#mnu")).toHaveClass(/open/);
+  await page.getByRole("button", { name: "Close menu" }).click();
+  await expect(page.locator("#mnu")).not.toHaveClass(/open/);
+});
+
+test("work filter shows the two mobile apps", async ({ page }) => {
+  await page.goto("/portfolio/");
+  await page.getByRole("button", { name: /Mobile apps/ }).click();
+  await expect(page.locator(".proj-wrap:not([hidden])")).toHaveCount(2);
+  await expect(page.locator("[data-count]")).toHaveText("2 projects");
+});
+
+test("contact form reports every missing required field", async ({ page }) => {
+  await page.goto("/contact/");
+  await page.getByRole("button", { name: "Send message" }).click();
+  await expect(page.locator(".err:not([hidden])")).toHaveCount(6);
+  await expect(page.locator("#full-name")).toBeFocused();
+});
+
+test("case study gallery opens the image viewer", async ({ page }) => {
+  await page.goto("/portfolio/gowabi/");
+  await page.locator("[data-lb]").first().click();
+  await expect(page.locator("#lb")).toHaveAttribute("open", "");
+  await page.keyboard.press("Escape");
+  await expect(page.locator("#lb")).not.toHaveAttribute("open", "");
+});
