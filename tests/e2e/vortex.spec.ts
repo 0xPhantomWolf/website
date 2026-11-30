@@ -93,3 +93,14 @@ test("the open phone menu keeps keyboard focus, and Escape closes it", async ({ 
   await expect(page.locator("#mnu")).not.toHaveClass(/open/);
   await expect(page.getByRole("button", { name: "Open menu" })).toBeFocused();
 });
+
+test("a FAQ question opens its answer", async ({ page }) => {
+  await page.goto("/");
+  const question = page.locator(".faq-q").first();
+  const answer = page.locator(".faq-a").first();
+  await question.scrollIntoViewIfNeeded();
+  await expect.poll(() => answer.evaluate((a) => a.getBoundingClientRect().height)).toBe(0);
+  await question.click();
+  await expect(question).toHaveAttribute("aria-expanded", "true");
+  await expect.poll(() => answer.evaluate((a) => a.getBoundingClientRect().height)).toBeGreaterThan(20);
+});
