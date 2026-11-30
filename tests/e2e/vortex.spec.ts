@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
 
 const routes = ["/", "/about/", "/portfolio/", "/portfolio/gowabi/", "/portfolio/medastare/", "/process/", "/team/", "/team/founder-ceo/", "/contact/", "/privacy/", "/terms/"];
@@ -42,4 +43,24 @@ test("case study gallery opens the image viewer", async ({ page }) => {
   await expect(page.locator("#lb")).toHaveAttribute("open", "");
   await page.keyboard.press("Escape");
   await expect(page.locator("#lb")).not.toHaveAttribute("open", "");
+});
+
+test("pages load under the Content-Security-Policy in public/_headers", async ({ page }) => {
+  const csp = readFileSync(new URL("../../public/_headers", import.meta.url), "utf8").match(/Content-Security-Policy:\s*(.+)/)?.[1].trim();
+  expect(csp).toBeTruthy();
+  await page.route("**/*", async (route) => {
+    if (route.request().resourceType() !== "document") return route.continue();
+    const res = await route.fetch();
+    await route.fulfill({ response: res, headers: { ...res.headers(), "content-security-policy": csp! } });
+  });
+  await page.addInitScript(() => {
+    const w = window as unknown as { cspViolations: string[] };
+    w.cspViolations = [];
+    document.addEventListener("securitypolicyviolation", (e) => w.cspViolations.push(`${e.violatedDirective} ${e.blockedURI.slice(0, 40)}`));
+  });
+  for (const route of ["/", "/portfolio/gowabi/", "/contact/"]) {
+    await page.goto(route);
+    await page.waitForLoadState("networkidle");
+    expect(await page.evaluate(() => (window as unknown as { cspViolations: string[] }).cspViolations), route).toEqual([]);
+  }
 });

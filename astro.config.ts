@@ -46,5 +46,10 @@ export default defineConfig({
   ],
   vite: {
     plugins: [tailwindcss()],
+    build: {
+      // Vite inlines small assets as data: URIs. public/_headers allows fonts from 'self' only,
+      // so a small Fontsource subset inlined that way is blocked: keep every font a file.
+      assetsInlineLimit: (file) => (/\.(woff2?|ttf|otf|eot)$/i.test(file) ? false : undefined),
+    },
   },
 });
