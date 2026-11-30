@@ -1,24 +1,9 @@
 ---
-import TeamProfile from "../../components/team/TeamProfile.astro";
-import { publicName } from "../../data/team";
-import { site } from "../../data/site";
-import BaseLayout from "../../layouts/BaseLayout.astro";
-import { getTeamForRender } from "../../lib/content/site-content";
-
+import VortexLayout from "../../layouts/VortexLayout.astro";
+import { PEOPLE, pageProfile, type Person } from "../../vortex/render";
 export function getStaticPaths() {
-  const members = getTeamForRender();
-  return members.map((member) => ({ params: { slug: member.slug }, props: { member } }));
+  return PEOPLE.map((p) => ({ params: { slug: p.slug }, props: { p } }));
 }
-
-const { member } = Astro.props;
-const name = publicName(member);
+const { p } = Astro.props as { p: Person };
 ---
-
-<BaseLayout
-  title={name ? `${name} — ${member.role}` : member.role}
-  description={name ? `${name}, ${member.role} at ${site.name}. ${member.intro}` : `${member.role} at ${site.name}. ${member.intro}`}
-  noindex={!member.isPublished}
-  image={member.portrait.src}
->
-  <TeamProfile member={member} />
-</BaseLayout>
+<VortexLayout title={`${p.name}, ${p.role}`} description={p.intro[0] ?? p.summary} image={p.portrait} active="/team/"><Fragment set:html={pageProfile(p)} /></VortexLayout>

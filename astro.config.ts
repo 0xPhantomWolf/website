@@ -3,7 +3,6 @@ import path from "node:path";
 import { defineConfig } from "astro/config";
 import mdx from "@astrojs/mdx";
 import sitemap from "@astrojs/sitemap";
-import tailwindcss from "@tailwindcss/vite";
 import { defaultSiteUrl } from "./src/data/defaults";
 import { team } from "./src/data/team";
 
@@ -45,6 +44,10 @@ export default defineConfig({
     }),
   ],
   vite: {
-    plugins: [tailwindcss()],
+    build: {
+      // Vite inlines small assets as data: URIs. public/_headers allows fonts from 'self' only,
+      // so a small Fontsource subset inlined that way is blocked: keep every font a file.
+      assetsInlineLimit: (file) => (/\.(woff2?|ttf|otf|eot)$/i.test(file) ? false : undefined),
+    },
   },
 });

@@ -86,8 +86,9 @@ test("public selectors share one approval rule and a stable order", () => {
 
   assert.equal(fs.existsSync(path.join(root, "src/pages/insights")), false);
   assert.doesNotMatch(fs.readFileSync(path.join(root, "src/data/site.ts"), "utf8"), /href: "\/insights"/);
-  assert.doesNotMatch(fs.readFileSync(path.join(root, "src/components/layout/Header.astro"), "utf8"), /Insights|isPublicInsight/);
-  assert.doesNotMatch(fs.readFileSync(path.join(root, "src/components/layout/Footer.astro"), "utf8"), /Insights|isPublicInsight/);
+  // Header, phone menu and footer navigation live in the Vortex layout and renderer.
+  assert.doesNotMatch(fs.readFileSync(path.join(root, "src/layouts/VortexLayout.astro"), "utf8"), /Insights|isPublicInsight/);
+  assert.doesNotMatch(fs.readFileSync(path.join(root, "src/vortex/render.ts"), "utf8"), /Insights|isPublicInsight/);
   assert.doesNotMatch(fs.readFileSync(path.join(root, "src/pages/index.astro"), "utf8"), /insights-heading|BlogCard|isPublicInsight/);
 });
 

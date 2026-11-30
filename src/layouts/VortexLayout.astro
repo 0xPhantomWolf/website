@@ -1,0 +1,87 @@
+---
+import "@fontsource/unbounded/600.css";
+import "@fontsource/unbounded/700.css";
+import "@fontsource/geist-sans/400.css";
+import "@fontsource/geist-sans/500.css";
+import "@fontsource/geist-sans/600.css";
+import "../styles/vortex.css";
+import { site } from "../data/site";
+import { lockup, logoMark } from "../vortex/render";
+import { ensureContentMode, getContentSource } from "../lib/content";
+
+// Same gate as the old BaseLayout. The pages still render src/vortex/content.json (the CMS is not
+// wired to them yet), but a CONTENT_SOURCE=cms build must fail closed when there is no valid active
+// release instead of publishing the local content. cms-shadow is audited by scripts, not here.
+if (getContentSource() === "cms") {
+  await ensureContentMode();
+}
+
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  noindex?: boolean;
+  active?: string;
+}
+const { title, description, image = "/og-vortex.png", noindex = false, active = "" } = Astro.props;
+const canonical = new URL(Astro.url.pathname, site.url).href;
+const fullTitle = title === site.name ? `${site.name}: software engineering for startups` : `${title} | ${site.name}`;
+const robots = noindex || site.urlIsPlaceholder ? "noindex, nofollow" : "index, follow";
+const nav: [string, string][] = [["/about/", "About"], ["/portfolio/", "Work"], ["/process/", "Process"], ["/team/", "Team"]];
+const org = { "@context": "https://schema.org", "@type": "Organization", name: site.name, url: site.url, logo: new URL("/apple-touch-icon.png", site.url).href, description: "Software engineering for startups." };
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content={robots} />
+    <link rel="canonical" href={canonical} />
+    <meta name="theme-color" content="#05060F" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={new URL(image, site.url).href} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json" set:html={JSON.stringify(org)} />
+    <script is:inline>try{if(!sessionStorage.getItem("vx-intro")){document.documentElement.classList.add("first");sessionStorage.setItem("vx-intro","1")}}catch(e){}</script>
+  </head>
+  <body>
+    <div class="loader" aria-hidden="true"><div class="loader-w" set:html={`${logoMark(132, true, "ld-draw")}<span class="lk"><span class="lk-1">Vortex</span><span class="lk-2">DIGITAL</span></span>`} /></div>
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="cur" aria-hidden="true"><div class="cur-dot"></div><div class="cur-ring"></div></div>
+    <header class="hdr">
+      <div class="hdr-in">
+        <Fragment set:html={lockup(36)} />
+        <nav class="nav" aria-label="Main">{nav.map(([href, label]) => <a href={href} aria-current={active === href ? "page" : undefined}>{label}</a>)}</nav>
+        <div class="hdr-cta">
+          <a class="btn btn-glow btn-sm" href="/contact/" data-magnetic>Start a project</a>
+          <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnu" data-menu-open>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"></path></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="mnu" id="mnu" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
+      <div class="mnu-top"><Fragment set:html={lockup(36)} /><button class="iconbtn" type="button" aria-label="Close menu" data-menu-close><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+      <nav aria-label="Menu">{[["/", "Home"], ...nav, ["/contact/", "Contact"]].map(([href, label], i) => <a href={href} style={`--i:${i}`}>{label}</a>)}</nav>
+      <div class="mnu-cta"><a class="btn btn-glow" href="/contact/">Start a project</a></div>
+    </div>
+    <main id="main" tabindex="-1"><slot /></main>
+    <dialog class="lb" id="lb" aria-label="Image viewer">
+      <div class="lb-bar"><p></p><div class="lb-btns">
+        <button class="iconbtn" type="button" aria-label="Previous image" data-lb-prev><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+        <button class="iconbtn" type="button" aria-label="Next image" data-lb-next><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+        <button class="iconbtn" type="button" aria-label="Close image viewer" data-lb-close><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+      </div></div>
+      <img class="lb-img" alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACw=" />
+    </dialog>
+    <script>import "../scripts/vortex.ts";</script>
+  </body>
+</html>

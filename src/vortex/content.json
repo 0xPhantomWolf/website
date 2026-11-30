@@ -1,0 +1,2028 @@
+{
+ "home": {
+  "eyebrow": "Software engineering for startups",
+  "title": "We Build Software That Moves Business Forward.",
+  "lede": "Vortex Digital helps startups design, build, and improve digital products: web and mobile applications, AI-powered software, and SaaS platforms with a foundation the team can keep changing.",
+  "spec_head": "Your Startup Idea Deserves Great Engineering.",
+  "spec_lede": "Building software takes more than writing code. Vortex Digital brings product design, web and mobile development, AI engineering, and technical delivery together to help startup teams build applications with a strong foundation.",
+  "specs": [
+   [
+    "Web Development",
+    "Custom web applications with accounts, APIs, and a frontend people can actually finish a task in."
+   ],
+   [
+    "Mobile Apps",
+    "iOS, Android, and cross-platform applications, with the API and account flows the product needs."
+   ],
+   [
+    "AI Solutions",
+    "AI features inside a product: assistants, retrieval, and workflows with human review and clear limits."
+   ],
+   [
+    "SaaS Development",
+    "Multi-user products with accounts, roles, tenant boundaries, and room for billing when you are ready."
+   ],
+   [
+    "Backend & APIs",
+    "APIs, data models, and integrations that keep the product’s rules in one place."
+   ],
+   [
+    "Cloud & DevOps",
+    "Environments, pipelines, and a deployment path more than one person can run."
+   ],
+   [
+    "UI/UX Design",
+    "Product design for software: journeys, prototypes, and interfaces engineering can build without guessing."
+   ],
+   [
+    "QA & Testing",
+    "Functional, regression, and API checks so a release has a record of what was actually validated."
+   ]
+  ],
+  "faq": [
+   [
+    "How do you start a new software project?",
+    "We start with a conversation about the product, the users, and what the first release has to do. If there is a fit, we follow with discovery and a written proposal. Scope, timing, and commercial terms are agreed there. They are not assumed from this website."
+   ],
+   [
+    "Can you improve an existing application?",
+    "Yes, when we can see the current product and the problem you want changed. We review the codebase or the product surface first, then recommend whether to extend it, stabilize it, or replace a part of it. We do not promise a rewrite before that review."
+   ],
+   [
+    "Do you build both web and mobile apps?",
+    "The practice covers custom web applications and mobile applications, including iOS, Android, and cross-platform work. Which path fits a product is decided in planning, not assumed for every inquiry."
+   ],
+   [
+    "Can you integrate AI into existing software?",
+    "We can add AI features such as assistants, retrieval over your own content, and workflow automation when the product and the data support them. A useful integration starts with the task the software should perform, not with a model name."
+   ],
+   [
+    "How do you manage testing and deployment?",
+    "Testing and release are part of the delivery plan. Critical paths are checked before a release, and deployment is set up so it can be repeated. The exact tooling is chosen for the project and written into the proposal."
+   ],
+   [
+    "What happens after product launch?",
+    "Support after launch is agreed before the project starts. That can include a fix window, monitoring, or a next phase of improvements. This website does not include an open-ended support promise."
+   ]
+  ],
+  "film": [
+   "A look at collaboration, from idea to launch",
+   "A short visual interpretation of the conversations, design reviews, and engineering work that shape digital products.",
+   "Illustrative team scenes, not footage of an actual company event."
+  ]
+ },
+ "stages": [
+  {
+   "title": "Discovery & Requirements",
+   "summary": "We learn the product, the users, and the constraints before recommending a build.",
+   "details": [
+    "Conversations with the people who know the problem, the users, and the limits.",
+    "A review of any existing product, codebase, or integrations that the new work has to live with.",
+    "A written statement of what the first release must do, and what it will leave for later."
+   ]
+  },
+  {
+   "title": "Architecture & Planning",
+   "summary": "We choose a technical shape, a sequence of work, and the risks worth naming early.",
+   "details": [
+    "An architecture sketch the client can question, not only a diagram for engineers.",
+    "A delivery plan with milestones, dependencies, and the decisions still open.",
+    "Environments, repositories, and access agreed before implementation starts."
+   ]
+  },
+  {
+   "title": "UI/UX & Prototyping",
+   "summary": "Interfaces are explored before they are expensive to change.",
+   "details": [
+    "Flows for the tasks users actually repeat.",
+    "Prototypes or interface drafts reviewed with the people who will sign off.",
+    "A design direction the engineering work can follow without reinventing the screen each sprint."
+   ]
+  },
+  {
+   "title": "Agile Development",
+   "summary": "We build in short cycles so progress is visible and feedback arrives while it still matters.",
+   "details": [
+    "Working software shown on a regular rhythm, not only at the end.",
+    "Code review and shared standards so the codebase stays readable.",
+    "A single thread for questions, scope changes, and blockers."
+   ]
+  },
+  {
+   "title": "QA & Validation",
+   "summary": "We check the product against the agreed behavior before it is treated as ready.",
+   "details": [
+    "Test passes for the critical paths, including the unhappy ones.",
+    "Fixes tracked in the open, with a clear line between a blocker and a later improvement.",
+    "Release notes the client can read without translating them."
+   ]
+  },
+  {
+   "title": "Deployment & Support",
+   "summary": "Launch includes the handover: how it is deployed, watched, and improved.",
+   "details": [
+    "A deployment path the team can repeat, with the access and runbooks that path needs.",
+    "An agreed window for fixes after release.",
+    "A conversation about what the next version should learn from the first one."
+   ]
+  }
+ ],
+ "about": {
+  "lede": "Vortex Digital brings software engineering, product design, and technical problem-solving together to help startups move from ideas to working digital products.",
+  "intro": [
+   "Vortex Digital is a software development agency. The work is aimed at startups: founders with an idea, early teams building a first product, and companies that already have software and need it to hold together as it grows.",
+   "Design, engineering, and testing sit in the same conversation. A product can need a web application, a mobile app, an AI feature, a SaaS foundation, a backend, a cloud path, an interface, and a real test pass. Those are parts of one build, not eight unrelated offers.",
+   "What we treat as quality is practical. The codebase should be readable by the next person who has to change it. Scope should be specific enough to build against. And the people making product decisions should be able to follow the technical ones without a translation layer."
+  ],
+  "challenges": [
+   [
+    "Founders Starting From an Idea",
+    "The hard part is turning a concept into an application someone can use. That means naming the first tasks the product must support, choosing a stack that fits those tasks, and leaving the rest for a later release."
+   ],
+   [
+    "Startups Building an MVP",
+    "An MVP is a narrow product, not a sketch that has to be thrown away. The goal is a release founders can put in front of users, on a codebase that can take the next round of changes."
+   ],
+   [
+    "Teams Improving Existing Products",
+    "Some startups already have a platform. The work is then usability, reliability, integrations, and structure: understanding what is there before deciding what should change."
+   ],
+   [
+    "Startups Preparing to Scale",
+    "Growth shows up as new requirements, more users, and more moving parts. Architecture, deployment, and testing have to keep up so the product does not depend on one person’s memory."
+   ]
+  ],
+  "principles": [
+   [
+    "Product Thinking",
+    "The first question is what the software has to do for the people who will use it. A feature that does not serve the release in front of us waits, even if it would look impressive in a plan."
+   ],
+   [
+    "Thoughtful Architecture",
+    "We choose the shape of the system for the product at hand: how data is owned, how tenants are separated, and which integrations are real. Those decisions are written down before they are expensive to undo."
+   ],
+   [
+    "Clean and Maintainable Code",
+    "Startups outgrow the first version. Naming, boundaries, and review exist so the next change is a normal piece of work, not an excavation."
+   ],
+   [
+    "User-Centered Design",
+    "Interfaces follow the task. Risky flows get prototyped so a founder can question them before engineering spends a sprint on the wrong screen."
+   ],
+   [
+    "Quality and Testing",
+    "A release includes the paths that fail, not only the path that demos well. Testing is planned with the build, and the team keeps a record of what was actually checked."
+   ],
+   [
+    "Collaborative Delivery",
+    "Founders stay close to the decisions. Working software is shown while it can still change, and a change in scope is written down instead of absorbed quietly."
+   ]
+  ],
+  "mission": [
+   "To help startups develop practical, reliable, and thoughtfully designed software products through clear collaboration and disciplined engineering.",
+   "It is the standard we want every project to meet."
+  ],
+  "vision": [
+   "To be a trusted technology partner for startups building products that solve meaningful problems.",
+   "The long view is a partnership that stays useful after the first release: design, engineering, and quality remaining in the same conversation as the product changes."
+  ]
+ },
+ "cases": [
+  {
+   "slug": "scaleup-systems",
+   "title": "ScaleUp Systems — Marketing Website for an AI Sales Platform",
+   "cardTitle": "ScaleUp Systems",
+   "client": "ScaleUp Systems",
+   "subtitle": "",
+   "description": "Vortex Digital developed the public marketing website for ScaleUp Systems using Next.js and React, including the homepage, product and feature sections, analytics presentation, pricing page, FAQs, and contact sections.",
+   "category": "Web Development / SaaS Marketing Website",
+   "industry": "Sales software",
+   "date": "2026-06-01",
+   "mediaLayout": "web",
+   "projectUrl": "https://scaleupsystems.ai/",
+   "projectUrlLabel": "View live product",
+   "technologies": [
+    "Next.js",
+    "React"
+   ],
+   "overview": "ScaleUp Systems publishes a marketing website for an AI-assisted sales product aimed at creators, coaches, and agencies. The site introduces the product, presents its features and pricing, and gives visitors a way to get in touch. Vortex Digital designed and developed that public website. This case study covers the website, not the signed-in ScaleUp Systems application.\n",
+   "challengeHeading": "Product challenge",
+   "challenge": "The public website has to explain the product, show what a visitor can review before signing up, and offer a path to ask a question.\n",
+   "featuresHeading": "Key features",
+   "features": [
+    {
+     "title": "Homepage",
+     "text": "The homepage introduces ScaleUp Systems and states how the product is positioned."
+    },
+    {
+     "title": "Product and feature sections",
+     "text": "Sections on the marketing site present the product and the capabilities it advertises."
+    },
+    {
+     "title": "Analytics feature presentation",
+     "text": "A section of the site illustrates the analytics feature. The panel is marketing artwork, not real results."
+    },
+    {
+     "title": "Pricing page",
+     "text": "The pricing page presents the public subscription plans."
+    },
+    {
+     "title": "FAQ",
+     "text": "An FAQ section answers common questions on the marketing site."
+    },
+    {
+     "title": "Contact sections",
+     "text": "Contact sections give visitors a way to reach ScaleUp Systems from the public site."
+    }
+   ],
+   "galleryHeading": "Product gallery",
+   "shots": [
+    {
+     "alt": "ScaleUp Systems homepage and product positioning on the public marketing website.",
+     "caption": "ScaleUp Systems homepage and product positioning.",
+     "kind": "Public website capture",
+     "src": "/assets/vortex/scaleup-systems-1-1600.webp",
+     "srcSmall": "/assets/vortex/scaleup-systems-1-800.webp",
+     "w": 1600,
+     "h": 1000
+    },
+    {
+     "alt": "Public marketing presentation of the ScaleUp Systems analytics feature.",
+     "caption": "Public analytics feature presentation.",
+     "kind": "Public marketing illustration (not authenticated dashboard)",
+     "src": "/assets/vortex/scaleup-systems-2-1600.webp",
+     "srcSmall": "/assets/vortex/scaleup-systems-2-800.webp",
+     "w": 1600,
+     "h": 1000
+    },
+    {
+     "alt": "Public ScaleUp Systems subscription pricing page.",
+     "caption": "Public subscription pricing page.",
+     "kind": "Public website capture",
+     "src": "/assets/vortex/scaleup-systems-3-1600.webp",
+     "srcSmall": "/assets/vortex/scaleup-systems-3-800.webp",
+     "w": 1600,
+     "h": 1000
+    }
+   ],
+   "technologyHeading": "Technical context",
+   "technology": [
+    {
+     "status": "Confirmed platform",
+     "text": "Vortex Digital built the public marketing website with Next.js and React."
+    }
+   ],
+   "role": "Marketing website design, UI implementation, and development",
+   "when": "June 2026 – Present",
+   "delivered": "Homepage; product and feature sections; analytics marketing presentation; pricing page; FAQ; contact sections.",
+   "builtWith": "Next.js and React.",
+   "integrations": "",
+   "qa": "",
+   "evidence": "The analytics image is a public marketing presentation. It is not a signed-in dashboard, and no figure in it is treated as a result.",
+   "summary": "Marketing website development using Next.js and React.",
+   "kinds": [
+    "web"
+   ],
+   "accent": "#5B7CFA"
+  },
+  {
+   "slug": "medastare",
+   "title": "MedaStaré — AI Fashion & Lifestyle Mobile App",
+   "cardTitle": "MedaStaré",
+   "client": "MedaStaré",
+   "subtitle": "Mobile application development with Next.js, Ionic, and Capacitor.",
+   "description": "Vortex Digital developed the MedaStaré mobile application, including the mobile UI/UX, a Next.js web or WebView experience, and the Ionic and Capacitor iOS application.",
+   "category": "Mobile Application / AI Fashion",
+   "industry": "Fashion and mobile software",
+   "date": "2026-08-01",
+   "mediaLayout": "mobile",
+   "projectUrl": "https://apps.apple.com/us/app/medastar%C3%A9/id6813994639",
+   "projectUrlLabel": "View live product",
+   "technologies": [
+    "Next.js",
+    "Ionic",
+    "Capacitor"
+   ],
+   "overview": "MedaStaré is an AI-powered fashion and lifestyle application. The public product brings styling assistance, a digital wardrobe, fashion discovery, and interactive experiences into a mobile app. Vortex Digital handled the complete mobile application development, including the mobile UI/UX implementation; individual AI, backend, payment, and social modules are not part of this case study. The project used Next.js for a web application or WebView experience, and Ionic with Capacitor for the iOS application.\n",
+   "challengeHeading": "Product purpose",
+   "challenge": "The published app brings fashion discovery, styling, wardrobe organization, and interactive experiences together in one mobile interface.\n",
+   "featuresHeading": "Public product features",
+   "features": [
+    {
+     "title": "AI fashion assistance",
+     "text": "MedAI offers styling guidance through text and voice."
+    },
+    {
+     "title": "Digital wardrobe",
+     "text": "Closeté is a place to organize clothes and outfits."
+    },
+    {
+     "title": "Generated fashion visuals",
+     "text": "FashionStaré offers AI try-on and generated fashion visuals."
+    },
+    {
+     "title": "Creator content discovery",
+     "text": "StarDay brings creator video and social discovery."
+    },
+    {
+     "title": "Fashion challenges",
+     "text": "MedArena hosts fashion challenges and other interactive experiences."
+    }
+   ],
+   "galleryHeading": "Screenshot gallery",
+   "shots": [
+    {
+     "alt": "App Store promotional screenshot of the MedaStaré MedArena fashion challenge.",
+     "caption": "MedArena fashion challenge experience.",
+     "kind": "App Store publisher promotional screenshot",
+     "src": "/assets/vortex/medastare-1-720.webp",
+     "w": 720,
+     "h": 1560
+    },
+    {
+     "alt": "App Store promotional screenshot of the MedaStaré StarDay creator content feed.",
+     "caption": "StarDay creator content feed.",
+     "kind": "App Store publisher promotional screenshot",
+     "src": "/assets/vortex/medastare-2-720.webp",
+     "w": 720,
+     "h": 1560
+    },
+    {
+     "alt": "App Store promotional screenshot of the MedaStaré Closeté digital wardrobe.",
+     "caption": "Closeté digital wardrobe.",
+     "kind": "App Store publisher promotional screenshot",
+     "src": "/assets/vortex/medastare-3-720.webp",
+     "w": 720,
+     "h": 1560
+    }
+   ],
+   "technologyHeading": "Technology stack",
+   "technology": [
+    {
+     "status": "Confirmed platform",
+     "text": "Next.js was used for a web application or WebView experience. Ionic and Capacitor were used for the iOS application framework and wrapper."
+    }
+   ],
+   "role": "Complete mobile application development, including mobile UI/UX implementation",
+   "when": "August 2026 – Present",
+   "delivered": "Mobile UI/UX implementation; Next.js web application or WebView experience; Ionic and Capacitor iOS application implementation.",
+   "builtWith": "Next.js, Ionic, and Capacitor.",
+   "integrations": "",
+   "qa": "",
+   "evidence": "All three images are official App Store promotional screenshots. They are not independently captured runtime screenshots, and the product interface in them was not altered.",
+   "summary": "Mobile application development with Next.js, Ionic, and Capacitor.",
+   "kinds": [
+    "mobile"
+   ],
+   "accent": "#C9A36A"
+  },
+  {
+   "slug": "gain-energy-upstrima",
+   "title": "Gain Energy / Upstrima — Website for an AI-Powered Energy Platform",
+   "cardTitle": "Gain Energy / Upstrima",
+   "client": "Gain Energy",
+   "subtitle": "Marketing website development for an AI-powered oil and gas engineering platform.",
+   "description": "Vortex Digital developed the public Gain Energy / Upstrima marketing website using Next.js and React, building the website interface and sections that present the platform’s capabilities, features, and industry use cases.",
+   "category": "Web Development / Energy Technology",
+   "industry": "Energy Technology / Oil and Gas",
+   "date": "2025-03-01",
+   "mediaLayout": "web",
+   "projectUrl": "https://www.gain.energy/",
+   "projectUrlLabel": "Visit Live Website",
+   "technologies": [
+    "Next.js",
+    "React"
+   ],
+   "overview": "Gain Energy presents Upstrima, an AI platform aimed at oil and gas engineering. The public website introduces the platform, its capabilities, and examples of how engineering teams might use it. Vortex Digital developed the public Gain Energy / Upstrima website, including the interface and sections that introduce the platform, its features, and its use cases. Vortex Digital also participated in the wider SaaS application work; specific SaaS modules are not detailed in this case study.\n",
+   "challengeHeading": "Website purpose",
+   "challenge": "The site gives prospective users a place to see the Upstrima platform, the capabilities it describes, AI agent use cases, and energy-industry applications.\n",
+   "featuresHeading": "Product features presented",
+   "features": [
+    {
+     "title": "AI agents for engineering applications",
+     "text": "The website introduces Upstrima’s AI agents as tools for engineering work."
+    },
+    {
+     "title": "Specialized operational use cases",
+     "text": "Public sections show engineering examples such as reporting, well-path review, and operational analysis. These are use cases the website presents."
+    },
+    {
+     "title": "Data-driven engineering insights",
+     "text": "The site describes analysis and insight for petroleum engineering work."
+    },
+    {
+     "title": "Oil and gas industry workflows",
+     "text": "The website explains industry-focused workflows for oil and gas teams."
+    }
+   ],
+   "galleryHeading": "Screenshot gallery",
+   "shots": [
+    {
+     "alt": "Public Gain Energy homepage with the Upstrima introduction for oil and gas engineering.",
+     "caption": "Public homepage introducing Upstrima.",
+     "kind": "Public website capture",
+     "src": "/assets/vortex/gain-energy-upstrima-1-1600.webp",
+     "srcSmall": "/assets/vortex/gain-energy-upstrima-1-800.webp",
+     "w": 1600,
+     "h": 1000
+    },
+    {
+     "alt": "Public Gain Energy features section with an AI agent marketplace graphic.",
+     "caption": "Features section with the agent marketplace graphic.",
+     "kind": "Public marketing illustration (not authenticated product)",
+     "src": "/assets/vortex/gain-energy-upstrima-2-1600.webp",
+     "srcSmall": "/assets/vortex/gain-energy-upstrima-2-800.webp",
+     "w": 1600,
+     "h": 1000
+    },
+    {
+     "alt": "Public Gain Energy page listing engineering AI agent use cases.",
+     "caption": "Industry use cases on the public website.",
+     "kind": "Public website capture",
+     "src": "/assets/vortex/gain-energy-upstrima-3-1600.webp",
+     "srcSmall": "/assets/vortex/gain-energy-upstrima-3-800.webp",
+     "w": 1600,
+     "h": 1000
+    }
+   ],
+   "technologyHeading": "Technology stack",
+   "technology": [
+    {
+     "status": "Confirmed platform",
+     "text": "Next.js and React were used for the public marketing website."
+    }
+   ],
+   "role": "Public marketing website development; additional SaaS application participation",
+   "when": "March 2025 – Present",
+   "delivered": "Public marketing website interface; product and feature presentation sections; industry use-case sections.",
+   "builtWith": "Next.js and React, for the public marketing website.",
+   "integrations": "",
+   "qa": "",
+   "evidence": "These three images are captures of the public marketing website. The features graphic is a marketing presentation. None of the images open an authenticated workspace, and no operational result is claimed.",
+   "summary": "Marketing website development using Next.js and React.",
+   "kinds": [
+    "web"
+   ],
+   "accent": "#1FB88A"
+  },
+  {
+   "slug": "gowabi",
+   "title": "GoWabi — Beauty & Wellness Marketing Website",
+   "cardTitle": "GoWabi",
+   "client": "GoWabi",
+   "subtitle": "Frontend website development focused on GoWabi’s brand, services, and public interface.",
+   "description": "Vortex Digital developed GoWabi’s public marketing website using HTML, CSS, and JavaScript, implementing the frontend layout and interface used to present the brand and its beauty and wellness services.",
+   "category": "Web Development / Beauty & Wellness",
+   "industry": "Beauty & Wellness",
+   "date": "2025-02-01",
+   "mediaLayout": "web",
+   "projectUrl": "https://www.gowabi.com/",
+   "projectUrlLabel": "Visit Live Website",
+   "technologies": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ],
+   "overview": "GoWabi works in the beauty and wellness services market. Its public website presents the brand and the services visitors can browse. Vortex Digital developed the frontend layout and interface for that marketing website, using HTML, CSS, and JavaScript to present the brand and its beauty and wellness services. The engagement ran from February 2025 through August 2026 and is complete. This case study covers that website work, not the booking marketplace behind the pages; the public site credits the GoWabi Team.\n",
+   "challengeHeading": "Website purpose",
+   "challenge": "The public website introduces the brand, organizes information about beauty and wellness services, and gives visitors a clear way to browse that offering.\n",
+   "featuresHeading": "Website features presented",
+   "features": [
+    {
+     "title": "Brand introduction",
+     "text": "The public homepage presents the GoWabi name, a wellness promotion, and photography of a beauty service. That is brand presentation on the marketing site."
+    },
+    {
+     "title": "Service categories",
+     "text": "The pages show beauty and wellness categories, including a spa and massage section. These are public service groupings visitors can see."
+    },
+    {
+     "title": "Service information",
+     "text": "A public venue page shows a place name, address, photography, and a short description of the venue. That is service information on the website."
+    },
+    {
+     "title": "Beauty and wellness imagery",
+     "text": "The screenshots use photography of treatments and venue interiors to present the services. The images are part of the public site."
+    },
+    {
+     "title": "Public navigation",
+     "text": "The pages include a menu, category navigation, breadcrumbs, and a search field. Listings, prices, ratings, and the map are part of GoWabi’s product."
+    }
+   ],
+   "galleryHeading": "Screenshot gallery",
+   "shots": [
+    {
+     "alt": "Public GoWabi homepage with the brand, a wellness promotion, service categories, and a search field.",
+     "caption": "Public homepage: brand, promotion, and service categories.",
+     "kind": "Public website capture",
+     "src": "/assets/vortex/gowabi-1-1600.webp",
+     "srcSmall": "/assets/vortex/gowabi-1-800.webp",
+     "w": 1600,
+     "h": 1000
+    },
+    {
+     "alt": "Public GoWabi spa and massage listings with filters and venue cards.",
+     "caption": "Spa and massage listings on the public site.",
+     "kind": "Public website capture",
+     "src": "/assets/vortex/gowabi-2-1600.webp",
+     "srcSmall": "/assets/vortex/gowabi-2-800.webp",
+     "w": 1600,
+     "h": 1000
+    },
+    {
+     "alt": "Public GoWabi venue page with a gallery, ratings, and a map.",
+     "caption": "Venue page with gallery, ratings, and a map.",
+     "kind": "Public website capture",
+     "src": "/assets/vortex/gowabi-3-1600.webp",
+     "srcSmall": "/assets/vortex/gowabi-3-800.webp",
+     "w": 1600,
+     "h": 1000
+    }
+   ],
+   "technologyHeading": "Technology stack",
+   "technology": [
+    {
+     "status": "Confirmed platform",
+     "text": "HTML provides the page structure and the content presented on the marketing website."
+    },
+    {
+     "status": "Confirmed platform",
+     "text": "CSS provides the layout, styling, and responsive presentation of that website."
+    },
+    {
+     "status": "Confirmed platform",
+     "text": "JavaScript provides frontend behavior and interactions on the marketing website."
+    }
+   ],
+   "role": "Public marketing website development",
+   "when": "February 2025 – August 2026. Completed.",
+   "delivered": "Marketing website frontend layout; public website interface; brand presentation; beauty and wellness service presentation.",
+   "builtWith": "HTML, CSS, and JavaScript.",
+   "integrations": "",
+   "qa": "",
+   "evidence": "These three images are captures of the public website. Listings, prices, ratings, and the map are visible product context. They are not evidence that Vortex Digital built those platform modules, and they are not captures from a development environment.",
+   "summary": "Marketing website development using HTML, CSS, and JavaScript.",
+   "kinds": [
+    "web"
+   ],
+   "accent": "#2DB39B"
+  },
+  {
+   "slug": "daniela-diamonds",
+   "title": "Daniela Diamonds — Jewelry E-commerce Storefront UI",
+   "cardTitle": "Daniela Diamonds",
+   "client": "Daniela Diamonds",
+   "subtitle": "Frontend development for a jewelry e-commerce storefront.",
+   "description": "Vortex Digital developed the frontend layout and interface for the Daniela Diamonds e-commerce storefront using HTML, CSS, and JavaScript, focusing on brand presentation and the visual display of jewelry products.",
+   "category": "E-commerce / Frontend Development",
+   "industry": "Luxury Jewelry / E-commerce / Retail",
+   "date": "2025-05-01",
+   "mediaLayout": "web",
+   "projectUrl": "https://danieladiamonds.com/",
+   "projectUrlLabel": "Visit Live Website",
+   "technologies": [
+    "HTML",
+    "CSS",
+    "JavaScript"
+   ],
+   "overview": "Daniela Diamonds is a jewelry business. Its public storefront presents the brand and jewelry collections on a customer-facing website. Vortex Digital implemented the frontend layout and user interface for that storefront. The work focused on presenting the brand and its jewelry products through a consistent customer-facing website experience. The engagement ran from May 2025 through September 2026 and is complete. This case study covers that frontend and user interface work, not the commerce systems behind the pages. The public site credits Belgium Webnet Inc., and this case study does not claim sole ownership of the store.\n",
+   "challengeHeading": "Storefront presentation",
+   "challenge": "The public storefront presents the jewelry brand, shows products, organizes public-facing content, and gives visitors a visually coherent place to browse.\n",
+   "featuresHeading": "Public storefront content",
+   "features": [
+    {
+     "title": "Jewelry imagery",
+     "text": "The homepage uses photography of necklaces and rings to introduce the brand. That imagery is part of the public storefront presentation."
+    },
+    {
+     "title": "Product collections",
+     "text": "The navigation groups diamonds, engagement rings, wedding rings, fine jewelry, and other collections. A public engagement-ring page shows a grid of ring photographs."
+    },
+    {
+     "title": "Product presentation",
+     "text": "A public product page shows several views of one ring, a name, and a price. Those are visible product-presentation areas."
+    },
+    {
+     "title": "Brand-focused layout",
+     "text": "The homepage pairs the Daniela Diamonds name with a full-width jewelry photograph and short brand lines. That is the visual brand presentation on the storefront."
+    },
+    {
+     "title": "Storefront navigation",
+     "text": "The pages share a header with collection links, search, and icons for an account, a wishlist, and a cart. The ring page also shows style, shape, and price controls, and the product page shows metal, size, and stone choices."
+    }
+   ],
+   "galleryHeading": "Screenshot gallery",
+   "shots": [
+    {
+     "alt": "Public Daniela Diamonds homepage with the brand name, jewelry photography, and collection navigation.",
+     "caption": "Public homepage: brand presentation and jewelry photography.",
+     "kind": "Public website capture",
+     "src": "/assets/vortex/daniela-diamonds-1-1600.webp",
+     "srcSmall": "/assets/vortex/daniela-diamonds-1-800.webp",
+     "w": 1600,
+     "h": 1000
+    },
+    {
+     "alt": "Public Daniela Diamonds engagement ring page with style and shape controls and a grid of rings.",
+     "caption": "Engagement-ring collection on the public storefront.",
+     "kind": "Public website capture",
+     "src": "/assets/vortex/daniela-diamonds-2-1600.webp",
+     "srcSmall": "/assets/vortex/daniela-diamonds-2-800.webp",
+     "w": 1600,
+     "h": 1000
+    },
+    {
+     "alt": "Public Daniela Diamonds product page showing a solitaire ring, metal choices, and size selection.",
+     "caption": "Product page with gallery and choices.",
+     "kind": "Public website capture",
+     "src": "/assets/vortex/daniela-diamonds-3-1600.webp",
+     "srcSmall": "/assets/vortex/daniela-diamonds-3-800.webp",
+     "w": 1600,
+     "h": 1000
+    }
+   ],
+   "technologyHeading": "Technology stack",
+   "technology": [
+    {
+     "status": "Confirmed platform",
+     "text": "HTML provides the storefront structure and the content presented on the public website."
+    },
+    {
+     "status": "Confirmed platform",
+     "text": "CSS provides the visual layout, styling, and presentation of that storefront."
+    },
+    {
+     "status": "Confirmed platform",
+     "text": "JavaScript provides frontend interface behavior and interactions."
+    }
+   ],
+   "role": "E-commerce storefront frontend and user interface development",
+   "when": "May 2025 – September 2026. Completed.",
+   "delivered": "Storefront frontend layout; public website interface; brand visual presentation; jewelry product visual presentation.",
+   "builtWith": "HTML, CSS, and JavaScript.",
+   "integrations": "",
+   "qa": "",
+   "evidence": "These three images are captures of the public storefront. Collection controls, product choices, and header icons are visible product context. They are not evidence of checkout, payment, or inventory work, and they are not captures from a development environment.",
+   "summary": "Storefront frontend development using HTML, CSS, and JavaScript.",
+   "kinds": [
+    "web",
+    "ecom"
+   ],
+   "accent": "#B9A27C"
+  },
+  {
+   "slug": "born-to-rock",
+   "title": "Born To Rock — Mobile Rhythm Game",
+   "cardTitle": "Born To Rock",
+   "client": "Born To Rock",
+   "subtitle": "Mobile rhythm game development with React, Ionic, and PixiJS.",
+   "description": "Vortex Digital developed the complete Born To Rock mobile rhythm game using React, Ionic, and PixiJS. The work included core rhythm gameplay, player input, audio synchronization, scoring, and the in-game interface and navigation.",
+   "category": "Mobile Game Development",
+   "industry": "Music / Rhythm Game",
+   "date": "2026-04-01",
+   "mediaLayout": "mobile",
+   "projectUrl": "https://apps.apple.com/us/app/born-to-rock-rhythm-game/id6789210953",
+   "projectUrlLabel": "View on App Store",
+   "technologies": [
+    "React",
+    "Ionic",
+    "PixiJS"
+   ],
+   "overview": "Born To Rock is a mobile rhythm game built around timing and interactive music. Vortex Digital developed the complete game. Our work covers the core rhythm gameplay, player input handling, audio synchronization, the scoring system, the in-game interface, menus, and navigation; online features such as multiplayer, leaderboards, cloud saves, and player accounts are not part of this case study. The engagement started in April 2026 and is ongoing.\n",
+   "challengeHeading": "Game development focus",
+   "challenge": "A rhythm game has to respond to the player, stay aligned with the music, and make the score understandable while play is underway. This engagement focused on that interaction: player input, rhythm-oriented play, synchronization between the audio and the gameplay, scoring feedback, the in-game interface, and movement through menus. Those are the systems Vortex Digital delivered.\n",
+   "featuresHeading": "Confirmed game systems",
+   "features": [
+    {
+     "title": "Core rhythm gameplay",
+     "text": "Vortex Digital implemented the interactive rhythm gameplay experience."
+    },
+    {
+     "title": "Player input",
+     "text": "Vortex Digital developed player input handling for gameplay interaction."
+    },
+    {
+     "title": "Audio synchronization",
+     "text": "Vortex Digital implemented synchronization between the audio and the gameplay."
+    },
+    {
+     "title": "Scoring system",
+     "text": "Vortex Digital developed the game scoring system."
+    },
+    {
+     "title": "In-game interface",
+     "text": "Vortex Digital implemented the in-game interface and the player-facing presentation."
+    },
+    {
+     "title": "Menus and navigation",
+     "text": "Vortex Digital developed the game menus and navigation."
+    }
+   ],
+   "galleryHeading": "Screenshot gallery",
+   "shots": [
+    {
+     "alt": "App Store promotional artwork for Born To Rock, showing a guitarist on a stage and a phone with the game on screen.",
+     "caption": "Promotional key art with a stage scene and a phone presentation of the game.",
+     "kind": "App Store publisher promotional screenshot",
+     "src": "/assets/vortex/born-to-rock-1-720.webp",
+     "w": 720,
+     "h": 1560
+    },
+    {
+     "alt": "App Store promotional artwork for Born To Rock, showing a phone with note lanes and colored input buttons.",
+     "caption": "Promotional artwork of the rhythm screen, with note lanes and input buttons.",
+     "kind": "App Store publisher promotional screenshot",
+     "src": "/assets/vortex/born-to-rock-2-720.webp",
+     "w": 720,
+     "h": 1560
+    },
+    {
+     "alt": "App Store promotional artwork for Born To Rock, showing a phone with a leaderboard screen.",
+     "caption": "Promotional artwork of a leaderboard screen. The scores and rankings shown are promotional, not measured results.",
+     "kind": "App Store publisher promotional screenshot",
+     "src": "/assets/vortex/born-to-rock-3-720.webp",
+     "w": 720,
+     "h": 1560
+    }
+   ],
+   "technologyHeading": "Technology stack",
+   "technology": [
+    {
+     "status": "Confirmed platform",
+     "text": "React provides the component-based application interface."
+    },
+    {
+     "status": "Confirmed platform",
+     "text": "Ionic provides the mobile-oriented application interface and experience."
+    },
+    {
+     "status": "Confirmed platform",
+     "text": "PixiJS provides the 2D graphics and rendering used for the game experience."
+    }
+   ],
+   "role": "Complete mobile rhythm game development",
+   "when": "April 2026 – Present. Ongoing.",
+   "delivered": "Core rhythm gameplay; player input handling; audio synchronization; scoring system; in-game user interface; menus; navigation.",
+   "builtWith": "React, Ionic, and PixiJS.",
+   "integrations": "",
+   "qa": "",
+   "evidence": "These three images are official App Store promotional screenshots. They are not runtime tests, debug-build captures, or recordings from a development environment. Marketing labels and on-screen figures in the artwork are promotional content, not verified performance or business results.",
+   "summary": "Complete mobile rhythm game development with React, Ionic, and PixiJS.",
+   "kinds": [
+    "mobile"
+   ],
+   "accent": "#A35CFF"
+  }
+ ],
+ "people": [
+  {
+   "slug": "founder-ceo",
+   "name": "Don Tran",
+   "role": "Founder & CEO",
+   "intro": [
+    "Founder and CEO with 9 years in software engineering, focused on backend systems, SaaS products, and AI solutions.",
+    "9 years in software engineering"
+   ],
+   "sections": [
+    {
+     "title": "Background",
+     "paras": [
+      "Don Tran leads Vortex Digital. Before founding the company, Don worked as a Senior Software Engineer.",
+      "Current work is the company’s technical strategy, oversight of software projects, startup client work, guidance for the engineering team, and the architecture decisions those projects depend on."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Responsibilities and expertise",
+     "paras": [],
+     "groups": [
+      {
+       "title": "Current responsibilities",
+       "items": [
+        [
+         "Technical strategy",
+         "Lead the technical direction of the company."
+        ],
+        [
+         "Project oversight",
+         "Oversee software development projects."
+        ],
+        [
+         "Startup clients",
+         "Work directly with startup clients."
+        ],
+        [
+         "Engineering guidance",
+         "Guide the engineering team."
+        ],
+        [
+         "Architecture decisions",
+         "Make the key architecture decisions."
+        ]
+       ]
+      },
+      {
+       "title": "Expertise",
+       "items": [
+        [
+         "Backend systems",
+         "Backend systems for the products the company takes on."
+        ],
+        [
+         "SaaS products",
+         "SaaS product work."
+        ],
+        [
+         "AI solutions",
+         "AI solutions alongside the rest of the engineering work."
+        ],
+        [
+         "Technical strategy",
+         "Technical strategy for the company."
+        ],
+        [
+         "Software architecture",
+         "Architecture decisions on software projects."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How this role supports startups",
+     "paras": [
+      "Startup clients work with Don on technical strategy and the architecture of the product, from the first scope through the engineering team that builds it."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Related disciplines",
+     "paras": [
+      "The people this role works with most closely."
+     ],
+     "groups": [
+      {
+       "title": "",
+       "items": [
+        [
+         "Joshua Mendoza",
+         "Co-Founder & CTO",
+         "Turns a commercial promise into an architecture and an engineering plan."
+        ],
+        [
+         "Lin Jiayi",
+         "CFO",
+         "Keeps the budget and the reporting attached to the scope that was agreed."
+        ],
+        [
+         "Pongsak Rattanakul",
+         "Project Manager",
+         "Carries the agreed plan into the week-to-week client conversation."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "summary": "Founder and CEO with 9 years in software engineering, focused on backend systems, SaaS products, and AI solutions.",
+   "portrait": "/assets/team/founder-ceo/portrait.webp",
+   "thumb": "/assets/team/founder-ceo/portrait-thumb.webp"
+  },
+  {
+   "slug": "cofounder-cto",
+   "name": "Joshua Mendoza",
+   "role": "Co-Founder & CTO",
+   "intro": [
+    "Co-founder and CTO with 10 years in software engineering, across full-stack development, cloud architecture, backend systems, and DevOps.",
+    "10 years in software engineering"
+   ],
+   "sections": [
+    {
+     "title": "Background",
+     "paras": [
+      "Joshua Mendoza co-founded Vortex Digital after working as a Senior Software Engineer and Technical Lead.",
+      "Current work is technical architecture and engineering execution, development-team management, cloud infrastructure and DevOps, code-quality review, and technical decisions with the CEO."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Responsibilities and expertise",
+     "paras": [],
+     "groups": [
+      {
+       "title": "Current responsibilities",
+       "items": [
+        [
+         "Technical architecture",
+         "Lead technical architecture for the engineering work."
+        ],
+        [
+         "Engineering execution",
+         "Lead how the engineering work gets done."
+        ],
+        [
+         "Development teams",
+         "Manage the development teams."
+        ],
+        [
+         "Cloud and DevOps",
+         "Oversee cloud infrastructure and DevOps."
+        ],
+        [
+         "Code quality",
+         "Review code quality and decide technical questions with the CEO."
+        ]
+       ]
+      },
+      {
+       "title": "Expertise",
+       "items": [
+        [
+         "Full-stack development",
+         "Full-stack development."
+        ],
+        [
+         "Cloud architecture",
+         "Cloud architecture."
+        ],
+        [
+         "Backend systems",
+         "Backend systems."
+        ],
+        [
+         "DevOps",
+         "DevOps and cloud infrastructure."
+        ],
+        [
+         "Engineering leadership",
+         "Engineering leadership and team management."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How this role supports startups",
+     "paras": [
+      "Startup products get a technical architecture and an engineering plan from Joshua, including cloud infrastructure, DevOps, and code review."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Related disciplines",
+     "paras": [
+      "The people this role works with most closely."
+     ],
+     "groups": [
+      {
+       "title": "",
+       "items": [
+        [
+         "Don Tran",
+         "Founder & CEO",
+         "Connects technical options to the business decision and the client promise."
+        ],
+        [
+         "Dmytro Melnyk",
+         "Senior Full-Stack Developer",
+         "Turns the architecture into working application code."
+        ],
+        [
+         "Sofia Vasylivna Melnyk",
+         "QA & DevOps Engineer",
+         "Connects the technical plan to testing and a repeatable release."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "summary": "Co-founder and CTO with 10 years in software engineering, across full-stack development, cloud architecture, backend systems, and DevOps.",
+   "portrait": "/assets/team/cofounder-cto/portrait.webp",
+   "thumb": "/assets/team/cofounder-cto/portrait-thumb.webp"
+  },
+  {
+   "slug": "cfo",
+   "name": "Lin Jiayi",
+   "role": "CFO",
+   "intro": [
+    "CFO with 8 years in corporate finance, covering financial planning, budgeting, and business operations.",
+    "8 years in corporate finance"
+   ],
+   "sections": [
+    {
+     "title": "Background",
+     "paras": [
+      "Lin Jiayi joined Vortex Digital after working as a Financial Analyst and Finance Manager.",
+      "Current work is financial planning and budgeting, cash flow, project profitability, financial reports, and growth and financial decisions with the CEO."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Responsibilities and expertise",
+     "paras": [],
+     "groups": [
+      {
+       "title": "Current responsibilities",
+       "items": [
+        [
+         "Financial planning",
+         "Oversee financial planning for the company."
+        ],
+        [
+         "Budgeting",
+         "Manage budgeting."
+        ],
+        [
+         "Cash flow",
+         "Manage cash flow."
+        ],
+        [
+         "Project profitability",
+         "Monitor project profitability."
+        ],
+        [
+         "Financial reports",
+         "Prepare financial reports and work with the CEO on growth and financial decisions."
+        ]
+       ]
+      },
+      {
+       "title": "Expertise",
+       "items": [
+        [
+         "Corporate finance",
+         "Corporate finance."
+        ],
+        [
+         "Financial planning",
+         "Financial planning."
+        ],
+        [
+         "Budgeting",
+         "Budgeting."
+        ],
+        [
+         "Cash flow management",
+         "Cash flow management."
+        ],
+        [
+         "Project profitability",
+         "Project profitability."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How this role supports startups",
+     "paras": [
+      "Startup engagements get a financial plan, a budget, and a view of project profitability from Lin, shared with the CEO when a growth decision has a cost."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Related disciplines",
+     "paras": [
+      "The people this role works with most closely."
+     ],
+     "groups": [
+      {
+       "title": "",
+       "items": [
+        [
+         "Don Tran",
+         "Founder & CEO",
+         "Uses the financial picture when deciding what the company should commit to."
+        ],
+        [
+         "Pongsak Rattanakul",
+         "Project Manager",
+         "Needs the cost effect of a schedule or scope change while it is still negotiable."
+        ],
+        [
+         "Joshua Mendoza",
+         "Co-Founder & CTO",
+         "Surfaces the cost of a technical option before it becomes the plan."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "summary": "CFO with 8 years in corporate finance, covering financial planning, budgeting, and business operations.",
+   "portrait": "/assets/team/cfo/portrait.webp",
+   "thumb": "/assets/team/cfo/portrait-thumb.webp"
+  },
+  {
+   "slug": "project-manager",
+   "name": "Pongsak Rattanakul",
+   "role": "Project Manager",
+   "intro": [
+    "Project manager with 8+ years leading cross-functional software and product teams through Agile delivery.",
+    "8+ years in project management"
+   ],
+   "sections": [
+    {
+     "title": "Background",
+     "paras": [
+      "Pongsak Rattanakul has worked as a Project Manager and Senior Project Manager on cross-functional software and product teams, and has also held Project Manager and Scrum Master roles at Vortex Digital.",
+      "That background covers Agile delivery of web and mobile applications, using Scrum, Kanban, and hybrid approaches. Current work at the company is Agile planning, stakeholder coordination, risk mitigation, and team delivery, including sprint planning."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Responsibilities and expertise",
+     "paras": [],
+     "groups": [
+      {
+       "title": "Current responsibilities",
+       "items": [
+        [
+         "Agile planning",
+         "Plan delivery with the engineering, product, and business people on the work, including sprint planning."
+        ],
+        [
+         "Stakeholder coordination",
+         "Coordinate stakeholders across those groups."
+        ],
+        [
+         "Risk mitigation",
+         "Surface delivery risk while the plan can still change."
+        ],
+        [
+         "Team delivery",
+         "Keep the team on the delivery that was agreed."
+        ]
+       ]
+      },
+      {
+       "title": "Expertise",
+       "items": [
+        [
+         "Project management",
+         "Project management for software and product teams."
+        ],
+        [
+         "Agile",
+         "Agile delivery."
+        ],
+        [
+         "Scrum",
+         "Scrum."
+        ],
+        [
+         "Kanban",
+         "Kanban."
+        ],
+        [
+         "Sprint planning",
+         "Sprint planning."
+        ],
+        [
+         "Stakeholder coordination",
+         "Stakeholder coordination."
+        ],
+        [
+         "Risk mitigation",
+         "Risk mitigation."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How this role supports startups",
+     "paras": [
+      "Startup delivery stays coordinated through Pongsak: Agile planning, the stakeholder conversation, and the risks that would move the release."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Related disciplines",
+     "paras": [
+      "The people this role works with most closely."
+     ],
+     "groups": [
+      {
+       "title": "",
+       "items": [
+        [
+         "Don Tran",
+         "Founder & CEO",
+         "Sets the engagement this role is coordinating."
+        ],
+        [
+         "Adrian Cruz",
+         "UI/UX & Product Designer",
+         "Needs a decision on flows before engineering builds the wrong screen."
+        ],
+        [
+         "Sofia Vasylivna Melnyk",
+         "QA & DevOps Engineer",
+         "Needs testing and release time inside the plan, not after it."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "summary": "Project manager with 8+ years leading cross-functional software and product teams through Agile delivery.",
+   "portrait": "/assets/team/project-manager/portrait.webp",
+   "thumb": "/assets/team/project-manager/portrait-thumb.webp"
+  },
+  {
+   "slug": "senior-fullstack-developer",
+   "name": "Dmytro Melnyk",
+   "role": "Senior Full-Stack Developer",
+   "intro": [
+    "Senior full-stack developer with 15+ years building web applications, internet services, and e-commerce platforms.",
+    "15+ years in web software development"
+   ],
+   "sections": [
+    {
+     "title": "Background",
+     "paras": [
+      "Dmytro Melnyk specializes in Magento 2 and Adobe Commerce, including Open Source, Enterprise, and headless Magento, with PHP, TypeScript, Next.js, Node.js, GraphQL, BFF, MySQL, and API integrations. Previous roles include Senior Software Developer and Engineering Competence Lead, with work on Magento upgrades, security patches, headless commerce, Magento Cloud, Google Cloud, and Vercel.",
+      "Current work is full-stack web applications, Magento and headless commerce implementations, API integrations, code review, performance and security, and mentoring junior developers."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Responsibilities and expertise",
+     "paras": [],
+     "groups": [
+      {
+       "title": "Current responsibilities",
+       "items": [
+        [
+         "Full-stack applications",
+         "Design and develop full-stack web applications."
+        ],
+        [
+         "Commerce implementations",
+         "Lead Magento and headless commerce implementations."
+        ],
+        [
+         "API integrations",
+         "Build API integrations."
+        ],
+        [
+         "Review and hardening",
+         "Review code and improve performance and security."
+        ],
+        [
+         "Mentoring",
+         "Mentor junior developers."
+        ]
+       ]
+      },
+      {
+       "title": "Expertise",
+       "items": [
+        [
+         "Magento 2",
+         "Magento 2, Open Source and Enterprise."
+        ],
+        [
+         "Adobe Commerce",
+         "Adobe Commerce."
+        ],
+        [
+         "Headless commerce",
+         "Headless Magento and headless commerce."
+        ],
+        [
+         "PHP",
+         "PHP."
+        ],
+        [
+         "TypeScript",
+         "TypeScript."
+        ],
+        [
+         "Next.js",
+         "Next.js."
+        ],
+        [
+         "Node.js",
+         "Node.js."
+        ],
+        [
+         "GraphQL",
+         "GraphQL."
+        ],
+        [
+         "BFF",
+         "Backend-for-frontend work."
+        ],
+        [
+         "MySQL",
+         "MySQL."
+        ],
+        [
+         "API integrations",
+         "API integrations."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How this role supports startups",
+     "paras": [
+      "Startup web products can draw on Dmytro for the application itself, including commerce platforms, APIs, and the review of performance and security."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Related disciplines",
+     "paras": [
+      "The people this role works with most closely."
+     ],
+     "groups": [
+      {
+       "title": "",
+       "items": [
+        [
+         "Joshua Mendoza",
+         "Co-Founder & CTO",
+         "Sets the architecture this implementation has to respect."
+        ],
+        [
+         "Adrian Cruz",
+         "UI/UX & Product Designer",
+         "Provides the flows and interface this role builds."
+        ],
+        [
+         "Sofia Vasylivna Melnyk",
+         "QA & DevOps Engineer",
+         "Checks the paths this role ships and the way they are released."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "summary": "Senior full-stack developer with 15+ years building web applications, internet services, and e-commerce platforms.",
+   "portrait": "/assets/team/senior-fullstack-developer/portrait.webp",
+   "thumb": "/assets/team/senior-fullstack-developer/portrait-thumb.webp"
+  },
+  {
+   "slug": "ai-engineer",
+   "name": "Carlo Garcia",
+   "role": "AI Engineer",
+   "intro": [
+    "AI engineer with 9 years in software engineering, including 4 years in AI and machine learning.",
+    "9 years in software engineering, including 4 years in AI and machine learning"
+   ],
+   "sections": [
+    {
+     "title": "Background",
+     "paras": [
+      "Carlo Garcia previously worked as a Python Developer and Machine Learning Engineer, building AI-powered applications and intelligent automation tools. The confirmed toolkit is Python, PyTorch, LangChain, LLM integration, RAG systems, vector databases, and AI agents.",
+      "Current work is AI-powered applications, LLM integrations and RAG pipelines, AI agents, vector databases, model performance, and deployment of those features into production with backend engineers."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Responsibilities and expertise",
+     "paras": [],
+     "groups": [
+      {
+       "title": "Current responsibilities",
+       "items": [
+        [
+         "AI applications",
+         "Design and develop AI-powered applications."
+        ],
+        [
+         "LLM and RAG",
+         "Build LLM integrations and RAG pipelines."
+        ],
+        [
+         "AI agents",
+         "Implement AI agents."
+        ],
+        [
+         "Vector databases",
+         "Work with vector databases and model performance."
+        ],
+        [
+         "Production deployment",
+         "Deploy AI features into production with backend engineers."
+        ]
+       ]
+      },
+      {
+       "title": "Expertise",
+       "items": [
+        [
+         "Python",
+         "Python."
+        ],
+        [
+         "PyTorch",
+         "PyTorch."
+        ],
+        [
+         "LangChain",
+         "LangChain."
+        ],
+        [
+         "LLMs",
+         "LLM integration."
+        ],
+        [
+         "RAG",
+         "RAG systems and pipelines."
+        ],
+        [
+         "Vector databases",
+         "Vector databases."
+        ],
+        [
+         "AI agents",
+         "AI agents."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How this role supports startups",
+     "paras": [
+      "Startup products that need an AI feature get the application, the retrieval pipeline, and the production handoff from Carlo."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Related disciplines",
+     "paras": [
+      "The people this role works with most closely."
+     ],
+     "groups": [
+      {
+       "title": "",
+       "items": [
+        [
+         "Joshua Mendoza",
+         "Co-Founder & CTO",
+         "Decides where an AI feature sits in the system and what it is allowed to touch."
+        ],
+        [
+         "Dmytro Melnyk",
+         "Senior Full-Stack Developer",
+         "Builds the application surface and API the feature has to live inside."
+        ],
+        [
+         "Sofia Vasylivna Melnyk",
+         "QA & DevOps Engineer",
+         "Needs a way to test model-backed behavior before release."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "summary": "AI engineer with 9 years in software engineering, including 4 years in AI and machine learning.",
+   "portrait": "/assets/team/ai-engineer/portrait.webp",
+   "thumb": "/assets/team/ai-engineer/portrait-thumb.webp"
+  },
+  {
+   "slug": "mobile-app-developer",
+   "name": "Matheus Pereira",
+   "role": "Mobile App Developer",
+   "intro": [
+    "Mobile app developer with 8 years in iOS and Android, including Flutter, native platforms, and API integration.",
+    "8 years in iOS and Android development"
+   ],
+   "sections": [
+    {
+     "title": "Background",
+     "paras": [
+      "Matheus Pereira previously worked as a Mobile Developer and Senior Mobile Engineer, building consumer apps and SaaS mobile products. The confirmed toolkit is Flutter, Dart, Swift, Kotlin, Firebase, REST APIs, and mobile performance work.",
+      "Current work is cross-platform Flutter apps, native iOS and Android features, API and Firebase integration, performance, bug fixes, and production-ready apps with designers and backend developers."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Responsibilities and expertise",
+     "paras": [],
+     "groups": [
+      {
+       "title": "Current responsibilities",
+       "items": [
+        [
+         "Flutter apps",
+         "Design and develop cross-platform Flutter apps."
+        ],
+        [
+         "Native features",
+         "Build native iOS and Android features."
+        ],
+        [
+         "APIs and Firebase",
+         "Integrate APIs and Firebase services."
+        ],
+        [
+         "Performance",
+         "Improve performance and fix bugs."
+        ],
+        [
+         "Production apps",
+         "Work with designers and backend developers on production-ready apps."
+        ]
+       ]
+      },
+      {
+       "title": "Expertise",
+       "items": [
+        [
+         "Flutter",
+         "Flutter."
+        ],
+        [
+         "Dart",
+         "Dart."
+        ],
+        [
+         "Swift",
+         "Swift."
+        ],
+        [
+         "Kotlin",
+         "Kotlin."
+        ],
+        [
+         "Firebase",
+         "Firebase."
+        ],
+        [
+         "REST APIs",
+         "REST APIs."
+        ],
+        [
+         "Mobile performance",
+         "Mobile app performance."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How this role supports startups",
+     "paras": [
+      "Startup mobile products get Flutter and native iOS and Android work from Matheus, including the APIs and Firebase services those apps call."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Related disciplines",
+     "paras": [
+      "The people this role works with most closely."
+     ],
+     "groups": [
+      {
+       "title": "",
+       "items": [
+        [
+         "Adrian Cruz",
+         "UI/UX & Product Designer",
+         "Designs the mobile flows this role implements."
+        ],
+        [
+         "Dmytro Melnyk",
+         "Senior Full-Stack Developer",
+         "Often owns the API and data the app calls."
+        ],
+        [
+         "Sofia Vasylivna Melnyk",
+         "QA & DevOps Engineer",
+         "Covers the test and release path for the builds this role produces."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "summary": "Mobile app developer with 8 years in iOS and Android, including Flutter, native platforms, and API integration.",
+   "portrait": "/assets/team/mobile-app-developer/portrait.webp",
+   "thumb": "/assets/team/mobile-app-developer/portrait-thumb.webp"
+  },
+  {
+   "slug": "uiux-product-designer",
+   "name": "Adrian Cruz",
+   "role": "UI/UX & Product Designer",
+   "intro": [
+    "UX research and human factors for Vortex Digital, including usability studies and interface evaluation. A year count was not supplied.",
+    "Experience in UX research and human factors; years not specified"
+   ],
+   "sections": [
+    {
+     "title": "Background",
+     "paras": [
+      "Adrian Cruz conducts user research, plans and runs usability studies, evaluates product interfaces, and turns those findings into design improvements with designers, developers, and product managers.",
+      "The agency has not established whether this work is exclusive or full-time. This profile describes the confirmed Vortex Digital responsibilities only."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Previous and external experience",
+     "paras": [
+      "Human Factors Engineer at Cepheid since May 2023, focused on UX and human factors for medical diagnostic products. That role is not Vortex Digital work.",
+      "Earlier, UX Lab Assistant at UEGroup, moderating in-person usability sessions and refining testing protocols and study environments, and Lead Vision Lab Coordinator at San José State University, supporting visual psychology experiments, data analysis, and assistant training.",
+      "MS in Human Factors and Ergonomics, San José State University. BA in Psychology, California State University, Fullerton.",
+      "Earlier roles and studies, separate from Vortex Digital."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Responsibilities and expertise",
+     "paras": [],
+     "groups": [
+      {
+       "title": "Current responsibilities",
+       "items": [
+        [
+         "User research",
+         "Conduct user research on Vortex Digital UI/UX and product design projects."
+        ],
+        [
+         "Usability studies",
+         "Plan and run usability studies."
+        ],
+        [
+         "Interface evaluation",
+         "Evaluate product interfaces."
+        ],
+        [
+         "Design improvements",
+         "Translate findings into design improvements."
+        ],
+        [
+         "Cross-functional work",
+         "Collaborate with designers, developers, and product managers."
+        ]
+       ]
+      },
+      {
+       "title": "Expertise",
+       "items": [
+        [
+         "UX research",
+         "UX research."
+        ],
+        [
+         "Usability studies",
+         "Usability studies."
+        ],
+        [
+         "Human factors",
+         "Human factors."
+        ],
+        [
+         "Human-centered product design",
+         "Human-centered product design."
+        ],
+        [
+         "Interface evaluation",
+         "Interface evaluation."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How this role supports startups",
+     "paras": [
+      "Startup product work can include Adrian for research, usability studies, and the design changes that follow from those findings."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Related disciplines",
+     "paras": [
+      "The people this role works with most closely."
+     ],
+     "groups": [
+      {
+       "title": "",
+       "items": [
+        [
+         "Don Tran",
+         "Founder & CEO",
+         "Confirms that the designed task matches the product the client asked for."
+        ],
+        [
+         "Dmytro Melnyk",
+         "Senior Full-Stack Developer",
+         "Implements the interface and needs states the design has already considered."
+        ],
+        [
+         "Matheus Pereira",
+         "Mobile App Developer",
+         "Needs mobile-specific flows when the product is an app."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "summary": "UX research and human factors for Vortex Digital, including usability studies and interface evaluation.",
+   "portrait": "/assets/team/uiux-product-designer/portrait.webp",
+   "thumb": "/assets/team/uiux-product-designer/portrait-thumb.webp"
+  },
+  {
+   "slug": "qa-devops-engineer",
+   "name": "Sofia Vasylivna Melnyk",
+   "role": "QA & DevOps Engineer",
+   "intro": [
+    "QA and DevOps engineer with 7 years across manual testing, automation, CI/CD, and deployment monitoring.",
+    "7 years in software QA and DevOps"
+   ],
+   "sections": [
+    {
+     "title": "Background",
+     "paras": [
+      "Sofia Vasylivna Melnyk previously worked as a QA Engineer and DevOps Engineer on web, mobile, and SaaS projects. The confirmed toolkit is manual and automated testing, Playwright, Selenium, Docker, CI/CD pipelines, GitHub Actions, AWS, and deployment monitoring.",
+      "Current work is test planning and execution, Playwright and Selenium suites, CI/CD pipelines, Docker-based environments, deployment monitoring, production issues, and reliability work with developers."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Responsibilities and expertise",
+     "paras": [],
+     "groups": [
+      {
+       "title": "Current responsibilities",
+       "items": [
+        [
+         "Testing",
+         "Plan and execute manual and automated tests."
+        ],
+        [
+         "Automation suites",
+         "Build Playwright and Selenium suites."
+        ],
+        [
+         "CI/CD",
+         "Maintain CI/CD pipelines."
+        ],
+        [
+         "Docker environments",
+         "Manage Docker-based environments."
+        ],
+        [
+         "Deployments",
+         "Monitor deployments, investigate production issues, and work with developers on reliability."
+        ]
+       ]
+      },
+      {
+       "title": "Expertise",
+       "items": [
+        [
+         "Manual QA",
+         "Manual testing."
+        ],
+        [
+         "Test automation",
+         "Automated testing."
+        ],
+        [
+         "Playwright",
+         "Playwright."
+        ],
+        [
+         "Selenium",
+         "Selenium."
+        ],
+        [
+         "Docker",
+         "Docker."
+        ],
+        [
+         "CI/CD",
+         "CI/CD pipelines."
+        ],
+        [
+         "GitHub Actions",
+         "GitHub Actions."
+        ],
+        [
+         "AWS",
+         "AWS."
+        ],
+        [
+         "Deployment monitoring",
+         "Deployment monitoring."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": "How this role supports startups",
+     "paras": [
+      "Startup releases get test planning, automation, and the deployment path from Sofia, including the pipelines and environments that path uses."
+     ],
+     "groups": []
+    },
+    {
+     "title": "Related disciplines",
+     "paras": [
+      "The people this role works with most closely."
+     ],
+     "groups": [
+      {
+       "title": "",
+       "items": [
+        [
+         "Joshua Mendoza",
+         "Co-Founder & CTO",
+         "Sets the technical bar a release has to meet."
+        ],
+        [
+         "Dmytro Melnyk",
+         "Senior Full-Stack Developer",
+         "Produces the changes this role tests and ships."
+        ],
+        [
+         "Pongsak Rattanakul",
+         "Project Manager",
+         "Needs test and release time visible in the schedule."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "summary": "QA and DevOps engineer with 7 years across manual testing, automation, CI/CD, and deployment monitoring.",
+   "portrait": "/assets/team/qa-devops-engineer/portrait.webp",
+   "thumb": "/assets/team/qa-devops-engineer/portrait-thumb.webp"
+  }
+ ],
+ "privacy": {
+  "title": "Privacy Policy.",
+  "notes": [
+   "This is a working template for a software company website. It is not legal advice and should be reviewed by qualified counsel before launch.",
+   "Template — requires legal review"
+  ],
+  "sections": [
+   {
+    "title": "Who this notice is for",
+    "blocks": [
+     {
+      "p": "This notice describes how Vortex Digital (“we”) handles personal information collected through this website. Vortex Digital is the public brand. A registered legal entity and address are not published here yet. Update those details, with counsel, before you rely on this page."
+     }
+    ]
+   },
+   {
+    "title": "Information we collect",
+    "blocks": [
+     {
+      "p": "If you use the contact form, we ask for:"
+     },
+     {
+      "ul": [
+       "Your name",
+       "Business email address",
+       "Company name",
+       "The type of software project you are considering",
+       "An estimated budget range",
+       "An expected timeline",
+       "A description of the project",
+       "Your confirmation that you have read this notice"
+      ]
+     },
+     {
+      "p": "A hidden field is included to reduce automated spam. Do not fill it in. We do not ask you to create an account, and this website does not run optional advertising cookies."
+     },
+     {
+      "p": "The hosting provider may process technical data such as IP address, browser type, and the pages requested in order to deliver and secure the site. That processing is described in the host’s own documentation."
+     }
+    ]
+   },
+   {
+    "title": "How we use information",
+    "blocks": [
+     {
+      "p": "Contact details are used to read your enquiry, reply to it, and prepare a proposal if you ask for one. We do not sell personal information. We do not use the form to build an advertising audience."
+     }
+    ]
+   },
+   {
+    "title": "Form delivery",
+    "blocks": [
+     {
+      "p": "When a form endpoint is configured, messages are sent to Formspree or a similar provider named in the site configuration. Until that endpoint is set, the form only lets you copy your inquiry as text. Nothing is sent, and the website does not receive the message itself. Review the provider’s terms and data-processing terms before you connect it."
+     }
+    ]
+   },
+   {
+    "title": "How long information is kept",
+    "blocks": [
+     {
+      "p": "Keep enquiries only as long as needed to respond, to maintain a record of the conversation, or to meet a legal duty. Set a specific retention period with your counsel and replace this sentence."
+     }
+    ]
+   },
+   {
+    "title": "Sharing",
+    "blocks": [
+     {
+      "p": "We share information with service providers who host the site or deliver the form, and with professional advisers when that is required. We may also disclose information if the law requires it."
+     }
+    ]
+   },
+   {
+    "title": "International visitors",
+    "blocks": [
+     {
+      "p": "The company is prepared to work with international clients. If you contact us from outside the country where the site is hosted, your information may be processed in that hosting location and by the form provider. The lawful basis for that processing depends on your location and must be confirmed in the reviewed policy."
+     }
+    ]
+   },
+   {
+    "title": "Your choices",
+    "blocks": [
+     {
+      "p": "Depending on where you live, you may have rights to access, correct, delete, or restrict personal information, or to object to certain processing. Use the contact page to make a request. A public inbox is not configured yet. We may need to confirm your identity before we act on it. This notice does not list every local right."
+     }
+    ]
+   },
+   {
+    "title": "Children",
+    "blocks": [
+     {
+      "p": "This website is intended for businesses and is not directed at children."
+     }
+    ]
+   },
+   {
+    "title": "Changes",
+    "blocks": [
+     {
+      "p": "When the policy changes, update the date at the top of this page. If a change is significant, say so in the notice you publish."
+     }
+    ]
+   },
+   {
+    "title": "Contact",
+    "blocks": [
+     {
+      "p": "Privacy questions can be sent through the contact page. A public inbox is not configured yet. A public postal address has not been added yet."
+     },
+     {
+      "p": "A software development agency for startups that need product design, engineering, and a clear path from an idea to a working application."
+     }
+    ]
+   }
+  ]
+ },
+ "terms": {
+  "title": "Terms of Service.",
+  "notes": [
+   "This is a working template for a software company website. It is not legal advice and should be reviewed by qualified counsel before launch.",
+   "Template — requires legal review"
+  ],
+  "sections": [
+   {
+    "title": "Using this website",
+    "blocks": [
+     {
+      "p": "This website introduces Vortex Digital and lets you send a project inquiry. The public brand is Vortex Digital. A registered legal name is not stated on this page. Browsing the site does not create a contract, a statement of work, or a promise of availability."
+     }
+    ]
+   },
+   {
+    "title": "Inquiries",
+    "blocks": [
+     {
+      "p": "Information you send through the contact form or by email is a request for a conversation. A reply, a proposal, and a signed agreement are separate steps. Case studies on this site describe the part of each product that Vortex Digital worked on."
+     }
+    ]
+   },
+   {
+    "title": "Intellectual property",
+    "blocks": [
+     {
+      "p": "The layout, writing, and original graphics on this website belong to the site owner unless a page says otherwise. Client work is governed by the contract for that project, not by this template."
+     }
+    ]
+   },
+   {
+    "title": "Liability",
+    "blocks": [
+     {
+      "p": "The site is provided as a public introduction. It may change, and pages may be incomplete while company details are being confirmed. Counsel should replace this section with the limitation language the company actually intends to use."
+     },
+     {
+      "p": "A software development agency for startups that need product design, engineering, and a clear path from an idea to a working application."
+     }
+    ]
+   }
+  ]
+ }
+}
