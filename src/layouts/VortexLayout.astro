@@ -7,6 +7,14 @@ import "@fontsource/geist-sans/600.css";
 import "../styles/vortex.css";
 import { site } from "../data/site";
 import { lockup, logoMark } from "../vortex/render";
+import { ensureContentMode, getContentSource } from "../lib/content";
+
+// Same gate as the old BaseLayout. The pages still render src/vortex/content.json (the CMS is not
+// wired to them yet), but a CONTENT_SOURCE=cms build must fail closed when there is no valid active
+// release instead of publishing the local content. cms-shadow is audited by scripts, not here.
+if (getContentSource() === "cms") {
+  await ensureContentMode();
+}
 
 interface Props {
   title: string;
