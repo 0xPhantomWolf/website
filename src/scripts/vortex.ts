@@ -23,18 +23,24 @@ function chrome() {
   onScroll();
   const mnu = $(".mnu"), open = $<HTMLButtonElement>("[data-menu-open]"), close = $<HTMLButtonElement>("[data-menu-close]");
   if (mnu && open && close) {
-    const setMenu = (o: boolean) => {
+    // While the menu is open, the page behind it is inert, so Tab stays inside the menu (it is aria-modal).
+    const behind = [$(".skip"), hdr, $("main")].filter((el): el is HTMLElement => !!el);
+    const isOpen = () => mnu.classList.contains("open");
+    const setMenu = (o: boolean, refocus = true) => {
       mnu.classList.toggle("open", o);
       mnu.setAttribute("aria-hidden", String(!o));
       mnu.toggleAttribute("inert", !o);
+      behind.forEach((el) => el.toggleAttribute("inert", o));
       document.body.style.overflow = o ? "hidden" : "";
       open.setAttribute("aria-expanded", String(o));
-      if (o) setTimeout(() => close.focus(), 60); else open.focus();
+      if (o) setTimeout(() => close.focus(), 60); else if (refocus) open.focus();
     };
     mnu.setAttribute("inert", "");
     open.addEventListener("click", () => setMenu(true));
     close.addEventListener("click", () => setMenu(false));
-    mnu.addEventListener("keydown", (e) => { if ((e as KeyboardEvent).key === "Escape") setMenu(false); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && isOpen()) setMenu(false); });
+    // The menu exists only below the 920px breakpoint; widening the window closes it so the page is not left inert.
+    matchMedia("(min-width: 921px)").addEventListener("change", (e) => { if (e.matches && isOpen()) setMenu(false, false); });
   }
   const loader = $(".loader");
   if (loader && document.documentElement.classList.contains("first")) setTimeout(() => loader.classList.add("done"), REDUCE ? 0 : 1250);

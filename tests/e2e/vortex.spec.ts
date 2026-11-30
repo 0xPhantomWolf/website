@@ -79,3 +79,17 @@ test("without a form endpoint, the contact form says nothing is sent", async ({ 
   await expect(page.locator("[data-done]")).toContainText("No message has been sent");
   await expect(page.locator("[data-done] textarea")).toHaveValue(/Test Person/);
 });
+
+test("the open phone menu keeps keyboard focus, and Escape closes it", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "Open menu" }).click();
+  await expect(page.getByRole("button", { name: "Close menu" })).toBeFocused();
+  for (let i = 0; i < 10; i++) {
+    await page.keyboard.press("Tab");
+    expect(await page.evaluate(() => !document.activeElement?.closest("header, main, .skip"))).toBe(true);
+  }
+  await page.keyboard.press("Escape");
+  await expect(page.locator("#mnu")).not.toHaveClass(/open/);
+  await expect(page.getByRole("button", { name: "Open menu" })).toBeFocused();
+});
