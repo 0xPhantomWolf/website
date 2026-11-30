@@ -96,7 +96,7 @@ export function tunnel(n = 18, op = 0.95, dur = 15, spread = 1, ysc = 0.6, small
 const pill = (t: string) => `<p class="pill" data-intro><i></i>${esc(t)}</p>`;
 const shead = (id: string, title: string, side = "") => `<div class="shead"><h2 id="${id}" class="fd" data-reveal>${title}</h2>${side ? `<div data-reveal>${side}</div>` : ""}</div>`;
 export const innerHero = (pillText: string, title: string, lede: string, extra = "", h = 640) =>
-  `<section class="hero inner" style="height:${h}px" aria-labelledby="page-h">${tunnel(10, 0.5, 22, 1.15, 0.55, true)}<div class="hero-c">${pill(pillText)}<h1 id="page-h" class="fd" data-split>${words(title)}</h1><p class="lede" data-intro>${lede}</p>${extra}</div></section>`;
+  `<section class="hero inner" style="--hero-h:${h}px" aria-labelledby="page-h">${tunnel(10, 0.5, 22, 1.15, 0.55, true)}<div class="hero-c">${pill(pillText)}<h1 id="page-h" class="fd" data-split>${words(title)}</h1><p class="lede" data-intro>${lede}</p>${extra}</div></section>`;
 
 /* ---------- footer ---------- */
 const NAV: [string, string][] = [["/about/", "About"], ["/portfolio/", "Work"], ["/process/", "Process"], ["/team/", "Team"]];

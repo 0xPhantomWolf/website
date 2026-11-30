@@ -104,3 +104,47 @@ test("a FAQ question opens its answer", async ({ page }) => {
   await expect(question).toHaveAttribute("aria-expanded", "true");
   await expect.poll(() => answer.evaluate((a) => a.getBoundingClientRect().height)).toBeGreaterThan(20);
 });
+
+for (const width of [320, 360]) {
+  test(`every /process/ hero button is fully visible at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 740 });
+    await page.goto("/process/");
+    const buttons = page.locator(".hero [data-jump]");
+    await expect(buttons).toHaveCount(6);
+    for (let i = 0; i < 6; i++) {
+      const button = buttons.nth(i);
+      // Scroll the page only: scrollIntoView() would also scroll the hero itself (overflow: hidden is
+      // still scrollable by script) and reveal a button a visitor could never see.
+      await button.evaluate((b) => {
+        const r = b.getBoundingClientRect();
+        window.scrollBy(0, r.top + r.height / 2 - innerHeight / 2);
+      });
+      // Inside the hero (which clips its overflow) and the viewport, and nothing else on top of it.
+      await expect
+        .poll(() =>
+          button.evaluate((b) => {
+            const hero = b.closest(".hero")!, r = b.getBoundingClientRect(), h = hero.getBoundingClientRect();
+            const top = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+            const inside = r.top >= h.top - 1 && r.bottom <= h.bottom + 1 && r.left >= -1 && r.right <= innerWidth + 1 && r.top >= -1 && r.bottom <= innerHeight + 1;
+            return hero.scrollTop === 0 && inside && !!top && b.contains(top);
+          }),
+        )
+        .toBe(true);
+    }
+  });
+}
+
+test("on phones the hero tunnel is faint behind the text and the scroll cue is hidden; desktop is unchanged", async ({ page }) => {
+  const hero = async () =>
+    page.evaluate(() => {
+      const q = (s: string) => document.querySelector(s) as HTMLElement;
+      return { tunnel: getComputedStyle(q(".hero .tunnel")).opacity, textAbove: getComputedStyle(q(".hero .hero-c")).zIndex, cue: q(".scroll-cue").checkVisibility() };
+    });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto("/");
+  expect(await hero()).toEqual({ tunnel: "0.55", textAbove: "2", cue: false });
+  await page.setViewportSize({ width: 1440, height: 900 });
+  expect(await hero()).toEqual({ tunnel: "1", textAbove: "2", cue: true });
+  const [cue, recent] = await Promise.all([page.locator(".scroll-cue").boundingBox(), page.locator(".hero .recent").boundingBox()]);
+  expect(cue!.y).toBeGreaterThanOrEqual(recent!.y + recent!.height);
+});
